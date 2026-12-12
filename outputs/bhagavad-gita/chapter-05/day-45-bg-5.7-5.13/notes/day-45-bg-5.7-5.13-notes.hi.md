@@ -574,7 +574,7 @@ BG 5.13: मन से सारे कर्मों का त्याग �
 
 ## Transcript Verification Flags
 
-- **Lecture identification:** The YouTube video is titled only "ISKCON Gorakhpur is live" (a live-stream recording). The day number and verse range are inferred: the class covers BG 5.7–5.13 and refers to 5.1–5.6 as the previous class; the series' last titled upload is Day 43 (BG 4.34–4.42), so the 5.1–5.6 class is taken as Day 44 and this class as Day 45. Rename the folder and slug if the channel later publishes a different day number.
+- **Lecture identification:** The YouTube video is titled only "ISKCON Gorakhpur is live" (a live-stream recording). The day number and verse range are inferred: the class covers BG 5.7–5.13 and refers to 5.1–5.6 as the previous class; the 5.1–5.6 class is the Day 44 recording (`w2hxev7MooM`, also untitled), which follows the series' last titled upload, Day 43 (BG 4.34–4.42). Rename the folder and slug if the channel later publishes a different day number.
 - **Sanskrit:** [exact Sanskrit omitted: auto-captions uncertain] applies to the main verse recitations and all incidental scriptural quotations in this class. Do not treat captioned recitations as exact quotations. The six main verse blocks (5.7, 5.8–5.9 joint, 5.10, 5.11, 5.12, 5.13) are supplied separately from vedabase.io and are not derived from the captions.
 - **Speaker:** The captions do not name the speaker; consistent with the series, the speaker is recorded as HG Adishyam Prabhuji.
 - **BG 3.40 reference [06:00; 12:00]:** The Third Chapter verse is captioned as "इंद्रियाणी मनोबुद्धि अस्य अधिष्ठानम उच्यते"; the teacher does not state the verse number. The note gives the phrase as the teacher recites it and identifies the section (lust) as he does.

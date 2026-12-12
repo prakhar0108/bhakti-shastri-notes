@@ -1,0 +1,20 @@
+{
+  "video_url": "https://www.youtube.com/watch?v=w2hxev7MooM",
+  "video_id": "w2hxev7MooM",
+  "title": "Day 44 | BG 5.1 - 5.6 | Karma-yoga – Action in Kṛṣṇa Consciousness | Bhakti Shastri Course",
+  "title_hi": "दिन 44 | BG 5.1 - 5.6 | कर्म-योग – कृष्णभावनाभावित कर्म | भक्ति शास्त्र कोर्स",
+  "youtube_title": "Bhakti Shastri Class",
+  "lecture_identification_note": "The YouTube upload is titled only 'Bhakti Shastri Class'. The verse range (BG 5.1 - 5.6) is taken from the lecture itself, which opens the Fifth Chapter after completing the Fourth; the day number follows the series sequence (Day 43 = BG 4.34 - 4.42).",
+  "speaker": "HG Adishyam Prabhuji",
+  "duration": "1:22:29",
+  "caption_language": "day-44-bg-5.1-5.6.hi-orig.vtt",
+  "line_count": 1918,
+  "transcript_path": "transcripts/day-44-bg-5.1-5.6-clean-transcript.txt",
+  "notes_source_path": "transcripts/day-44-bg-5.1-5.6-notes-source.md",
+  "notes_path": "notes/day-44-bg-5.1-5.6-notes.md",
+  "notes_path_hi": "notes/day-44-bg-5.1-5.6-notes.hi.md",
+  "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
+  "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes."
+}
