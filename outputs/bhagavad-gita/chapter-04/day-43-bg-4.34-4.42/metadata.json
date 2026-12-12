@@ -14,5 +14,9 @@
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
-  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes."
+  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes.",
+  "short_title": "BG 4.34 – 4.42 · How Is Transcendental Knowledge Received?",
+  "short_title_hi": "BG 4.34 – 4.42 · दिव्य ज्ञान कैसे प्राप्त होता है?",
+  "gist": "Knowledge is received from a self-realized guru through submission, inquiry and service; it burns all karmic reactions, comes to the faithful and committed, and is lost to the doubter — so cut doubt with knowledge and stand up.",
+  "gist_hi": "दिव्य ज्ञान तत्त्वदर्शी गुरु से प्रणिपात, परिप्रश्न और सेवा द्वारा मिलता है; यह सारे कर्म-फल भस्म करता है, श्रद्धावान और तत्पर को मिलता है और संशयात्मा खो देता है — इसलिए ज्ञान से संशय काटो और उठो।"
 }

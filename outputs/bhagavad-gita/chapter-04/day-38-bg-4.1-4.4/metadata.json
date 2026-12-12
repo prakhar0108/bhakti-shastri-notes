@@ -14,5 +14,9 @@
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
-  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes."
+  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes.",
+  "short_title": "BG 4.1 – 4.4 · Who Is Qualified to Understand the Gita?",
+  "short_title_hi": "BG 4.1 – 4.4 · गीता को समझने का अधिकारी कौन?",
+  "gist": "Kṛṣṇa traces the Gita's knowledge through disciplic succession, shows it survives only through practitioners, names devotion and friendship — not intelligence — as the qualification to understand it, and Arjuna models asking ‘how can I understand?’ rather than challenging.",
+  "gist_hi": "भगवान परंपरा द्वारा गीता के ज्ञान का इतिहास बताते हैं, दिखाते हैं कि ज्ञान केवल प्रैक्टिशनर्स से जीवित रहता है, उसे समझने की योग्यता बुद्धि नहीं बल्कि भक्त और सखा होना बताते हैं, और अर्जुन चुनौती के बजाय ‘मैं कैसे समझूँ?’ पूछने का तरीका दिखाते हैं।"
 }

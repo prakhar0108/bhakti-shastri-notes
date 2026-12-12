@@ -13,5 +13,9 @@
   "title_hi": "दिन 19 | BG 2.22 - 2.30 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.22 – 2.30 · Can Anything Touch the Soul?",
+  "short_title_hi": "BG 2.22 – 2.30 · क्या कुछ भी आत्मा को छू सकता है?",
+  "gist": "The soul changes bodies like clothes and is beyond every element, the senses and the mind — known only through scripture — and even on the materialist premise there is nothing to lament, so Arjuna should grieve for no one and do his duty.",
+  "gist_hi": "आत्मा वस्त्रों की तरह शरीर बदलती है और हर तत्व, इंद्रियों तथा मन से परे है — केवल शास्त्र से जानी जाती है — और भौतिकवादी आधार पर भी शोक का कुछ नहीं, इसलिए अर्जुन किसी के लिए शोक न करें और अपना कर्तव्य करें।"
 }

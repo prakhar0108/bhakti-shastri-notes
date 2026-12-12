@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-094-bg-8.8-8.13-notes-source.md",
   "notes_path": "notes/bs-094-bg-8.8-8.13-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 8.8 – 8.13 · How does the yogi remember Kṛṣṇa at death?",
+  "gist": "Kṛṣṇa's identity needs revelation; the proportion of bhakti decides one's destination; meditation is a rewarding challenge; and the demanding yoga route of raising the life-air still needs devotional remembrance."
 }

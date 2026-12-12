@@ -10,6 +10,24 @@ import {
   ExamQuestion,
   ExamVerse,
 } from "@/components/mdx/exam-qa";
+import {
+  Analogy,
+  AnalogyDeck,
+  ArgumentSteps,
+  AtAGlance,
+  InShort,
+  LectureHero,
+  LectureTimeline,
+  Practice,
+  QA,
+  Quote,
+  Recall,
+  SectionTime,
+  Story,
+  Takeaway,
+  Ts,
+} from "@/components/mdx/lecture";
+import { Deep, SectionBody } from "@/components/mdx/reading-mode";
 
 export function getMDXComponents(components?: MDXComponents) {
   return {
@@ -24,6 +42,23 @@ export function getMDXComponents(components?: MDXComponents) {
     ExamQuestions,
     ExamQuestion,
     ExamVerse,
+    Analogy,
+    AnalogyDeck,
+    ArgumentSteps,
+    AtAGlance,
+    Deep,
+    InShort,
+    LectureHero,
+    LectureTimeline,
+    Practice,
+    QA,
+    Quote,
+    Recall,
+    SectionBody,
+    SectionTime,
+    Story,
+    Takeaway,
+    Ts,
     ...components,
   } satisfies MDXComponents;
 }

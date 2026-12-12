@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-059-bg-2.71-3.3-notes-source.md",
   "notes_path": "notes/bs-059-bg-2.71-3.3-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.71 – 3.3 · Why Was Arjuna Still Confused?",
+  "gist": "Chapter 2 ends with peace resting on love for Kṛṣṇa and the brāhmī state; Arjuna, hearing peace and intelligence externally, asks about action versus inaction, and Kṛṣṇa's two paths point to bhakti — which Prabhupāda keeps in view on every page."
 }

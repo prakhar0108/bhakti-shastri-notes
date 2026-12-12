@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-150-nod-preface-introduction-notes-source.md",
   "notes_path": "notes/bs-150-nod-preface-introduction-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "Nectar of Devotion Preface & Introduction · Why only bhakti-rasa lasts",
+  "gist": "The Nectar of Devotion, Prabhupāda’s summary study of the rasa of bhakti, crowns the course; material pleasure never lasts but love for Kṛṣṇa does, devotees sport in the ocean of devotion beyond time, and pure devotion keeps only one desire."
 }

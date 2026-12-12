@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-043-bg-1.1-1.7-notes-source.md",
   "notes_path": "notes/bs-043-bg-1.1-1.7-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 1.1 – 1.7 · What do Dhṛtarāṣṭra's and Duryodhana's first words reveal?",
+  "gist": "The Gītā is śruti within smṛti and a yoga-śāstra; Dhṛtarāṣṭra's one verse reveals attachment that makes the powerful powerless and divides one family, while Duryodhana's anxious politics manipulates Droṇa and lists the enemy without looking afraid."
 }

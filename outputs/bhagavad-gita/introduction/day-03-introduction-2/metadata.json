@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-03-introduction-2-notes.hi.md",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
-  "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. This class covers no numbered Bhagavad-gita verse of its own; scriptural references mentioned in passing are cited by number only, never reproduced from memory."
+  "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. This class covers no numbered Bhagavad-gita verse of its own; scriptural references mentioned in passing are cited by number only, never reproduced from memory.",
+  "short_title": "Introduction 2 · The Preface and the Chain of Chapters",
+  "short_title_hi": "परिचय 2 · प्राक्कथन और अध्यायों की शृंखला",
+  "gist": "Srila Prabhupada claims only that nothing was adulterated; each of the eighteen chapters grows out of a difficulty the previous one raised, devotion sits as the jewel in the middle six, and the Introduction asks us to receive the Gita as Arjuna did.",
+  "gist_hi": "श्रील प्रभुपाद केवल यही श्रेय लेते हैं कि कुछ मिलाया नहीं गया; अठारह में से हर अध्याय पिछले अध्याय से उठी किसी कठिनाई से निकलता है, भक्ति बीच के छह अध्यायों में रत्न की तरह है, और परिचय कहता है कि गीता को वैसे ग्रहण करें जैसे अर्जुन ने किया।"
 }

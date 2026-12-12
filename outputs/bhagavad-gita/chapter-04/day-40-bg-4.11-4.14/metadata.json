@@ -14,5 +14,9 @@
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
-  "caption_availability_note": "Only the original hi-orig caption track is stored in work/. It is the authoritative source for both the English and the Hindi notes."
+  "caption_availability_note": "Only the original hi-orig caption track is stored in work/. It is the authoritative source for both the English and the Hindi notes.",
+  "short_title": "BG 4.11 – 4.14 · Reciprocation, demigods and varṇa",
+  "short_title_hi": "BG 4.11 – 4.14 · आदान-प्रदान, देवता और वर्ण",
+  "gist": "Krishna reciprocates exactly as each soul surrenders, so the task is to purify that surrender; demigods give quickly what we want, Krishna gives what we need; the four varṇas follow quality and work, not birth; and work binds only through desire for its fruit.",
+  "gist_hi": "कृष्ण हर जीव के साथ ठीक वैसे ही आदान-प्रदान करते हैं जैसे वह शरण लेता है, इसलिए काम शरणागति को शुद्ध करना है; देवता जल्दी वह देते हैं जो हम चाहते हैं, कृष्ण वह देते हैं जिसकी आवश्यकता है; चार वर्ण गुण और कर्म से हैं, जन्म से नहीं; और कर्म केवल फल की इच्छा से बाँधता है।"
 }

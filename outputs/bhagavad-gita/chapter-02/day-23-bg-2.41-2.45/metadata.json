@@ -13,5 +13,9 @@
   "title_hi": "दिन 23 | BG 2.41 - 2.45 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.41 – 2.45 · One Aim, One Intelligence",
+  "short_title_hi": "BG 2.41 – 2.45 · एक लक्ष्य, एक बुद्धि",
+  "gist": "Resolute intelligence has one aim; the flowery words of the Vedas carry the consciousness away, and Kṛṣṇa calls Arjuna above the three modes.",
+  "gist_hi": "दृढ़ बुद्धि का एक ही लक्ष्य होता है; वेदों की पुष्पित वाणी चेतना को हर लेती है, और कृष्ण अर्जुन को तीनों गुणों से ऊपर उठने को कहते हैं।"
 }

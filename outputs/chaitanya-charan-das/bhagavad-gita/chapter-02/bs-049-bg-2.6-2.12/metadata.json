@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-049-bg-2.6-2.12-notes-source.md",
   "notes_path": "notes/bs-049-bg-2.6-2.12-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.6 – 2.12 · Why Can No Kingdom Cure Arjuna’s Grief?",
+  "gist": "Seeing only losses, Arjuna surrenders to Kṛṣṇa, since no kingdom can cure an emotional grief; Kṛṣṇa smiles as friend becomes master, says knowledge shows in educated emotions, and declares that He and every soul are eternal individuals."
 }

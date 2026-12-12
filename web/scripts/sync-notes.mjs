@@ -27,6 +27,9 @@ const OTHER_SESSIONS_SLUG = "other-sessions";
 const CCD_SLUG = "chaitanya-charan-das";
 const CCD_DIR = path.join(OUTPUTS_DIR, CCD_SLUG);
 const CCD_TEACHER = "HG Chaitanya Charan Das";
+const RSD_SLUG = "radheshyam-das";
+const RSD_DIR = path.join(OUTPUTS_DIR, RSD_SLUG);
+const RSD_TEACHER = "HG Radheshyam Das";
 
 // The teacher for the whole Bhakti Shastri course; credited on every generated page.
 const TEACHER_NAME = "HG Adishyam Prabhuji";
@@ -246,7 +249,7 @@ async function findNoteGroups(dir, groups = []) {
 
   for (const entry of entries) {
     if (!entry.isDirectory()) continue;
-    if (["notes", "transcripts", "work", "shared", CCD_SLUG].includes(entry.name))
+    if (["notes", "transcripts", "work", "shared", CCD_SLUG, RSD_SLUG].includes(entry.name))
       continue;
     await findNoteGroups(path.join(dir, entry.name), groups);
   }
@@ -455,6 +458,9 @@ function injectArgumentMapFlowchart(body, flowchartHeading) {
   const section = lines.slice(sectionStart, sectionEnd);
 
   let argumentText = null;
+  // [start, end) of the source lines holding the argument text; the flowchart replaces them.
+  let textStart = -1;
+  let textEnd = -1;
   for (let i = 0; i < section.length; i++) {
     const line = section[i];
     const boldMatch =
@@ -462,12 +468,19 @@ function injectArgumentMapFlowchart(body, flowchartHeading) {
         line,
       );
     if (boldMatch) {
-      argumentText = boldMatch[2]?.trim() || section[i + 1]?.trim() || null;
+      const inline = boldMatch[2]?.trim();
+      argumentText = inline || section[i + 1]?.trim() || null;
+      textStart = sectionStart + i;
+      textEnd = textStart + (inline ? 1 : 2);
       break;
     }
     if (/^#{2,4}\s*argument in one line/i.test(line)) {
-      const next = section.slice(i + 1).find((l) => l.trim() !== "");
-      if (next) argumentText = next.replace(/`/g, "").trim();
+      const offset = section.slice(i + 1).findIndex((l) => l.trim() !== "");
+      if (offset !== -1) {
+        argumentText = section[i + 1 + offset].replace(/`/g, "").trim();
+        textStart = sectionStart + i;
+        textEnd = sectionStart + i + 2 + offset;
+      }
       break;
     }
   }
@@ -539,9 +552,9 @@ function injectArgumentMapFlowchart(body, flowchartHeading) {
   ];
 
   const newLines = [
-    ...lines.slice(0, sectionEnd),
+    ...lines.slice(0, textStart),
     ...flowchartBlock,
-    ...lines.slice(sectionEnd),
+    ...lines.slice(textEnd),
   ];
   return newLines.join("\n");
 }
@@ -639,6 +652,7 @@ async function writeBookLibrary(
   otherEntries = [],
   examEntries = [],
   hasCcd = false,
+  hasRsd = false,
 ) {
   const availableChapters = [...entriesByChapter.keys()].sort((a, b) => a - b);
   const books = BOOKS.map((book) =>
@@ -664,7 +678,7 @@ async function writeBookLibrary(
           `  <BookCard href="${urlPrefix}/${b.slug}" title={${yamlString(b.title)}} cover="${b.cover}" alt={${yamlString(b.alt)}} status={${yamlString(b.status)}} available={${b.available}} />`,
       ),
       "</BookGrid>",
-      ...(examEntries.length > 0 || hasCcd
+      ...(examEntries.length > 0 || hasCcd || hasRsd
         ? [
             "",
             "<Cards>",
@@ -676,6 +690,11 @@ async function writeBookLibrary(
             ...(hasCcd
               ? [
                   `  <Card title="${CCD_TEACHER}" description="Bhakti Shastri lecture notes by ${CCD_TEACHER}" href="${urlPrefix}/${CCD_SLUG}" />`,
+                ]
+              : []),
+            ...(hasRsd
+              ? [
+                  `  <Card title="${RSD_TEACHER}" description="Bhakti Shastri lecture notes by ${RSD_TEACHER}" href="${urlPrefix}/${RSD_SLUG}" />`,
                 ]
               : []),
             "</Cards>",
@@ -693,6 +712,7 @@ async function writeBookLibrary(
       ...books.map((b) => b.slug),
       ...(examEntries.length > 0 ? [EXAM_PREP_SLUG] : []),
       ...(hasCcd ? [CCD_SLUG] : []),
+      ...(hasRsd ? [RSD_SLUG] : []),
       ...(otherEntries.length > 0 ? [OTHER_SESSIONS_SLUG] : []),
     ],
   });
@@ -1161,6 +1181,7 @@ async function writeRootLanding(
   hasOtherSessions = false,
   hasExamPrep = false,
   hasCcd = false,
+  hasRsd = false,
 ) {
   const books = BOOKS.map((book) =>
     book.slug === "bhagavad-gita"
@@ -1196,6 +1217,11 @@ async function writeRootLanding(
       ...(hasCcd
         ? [
             `  <Card title="${CCD_TEACHER}" description="Bhakti Shastri lecture notes by ${CCD_TEACHER}" href="/docs/en/${CCD_SLUG}" />`,
+          ]
+        : []),
+      ...(hasRsd
+        ? [
+            `  <Card title="${RSD_TEACHER}" description="Bhakti Shastri lecture notes by ${RSD_TEACHER}" href="/docs/en/${RSD_SLUG}" />`,
           ]
         : []),
       ...(hasOtherSessions
@@ -1248,7 +1274,9 @@ async function writeCcdLectureList(dir, { title, description, intro, back }, lis
  */
 async function syncChaitanyaCharanDas(baseDir, urlPrefix) {
   const groups = (await pathExists(CCD_DIR)) ? await findNoteGroups(CCD_DIR) : [];
+  const sectionUrl = `${urlPrefix}/${CCD_SLUG}`;
   const entriesByBook = new Map();
+  const pages = [];
   for (const group of groups) {
     const metadata = await loadMetadata(group.parentDir);
     const book = path.relative(CCD_DIR, group.parentDir).split(path.sep)[0];
@@ -1257,26 +1285,60 @@ async function syncChaitanyaCharanDas(baseDir, urlPrefix) {
       const baseName = file.replace(/\.md$/, "");
       const slug = slugify(`${CCD_SLUG}-${baseName.replace(/-notes$/, "")}`);
       const title = metadata?.title ?? firstHeading(rawBody) ?? baseName;
+      const entry = {
+        slug,
+        title,
+        session: extractSessionNumber(title),
+        chapter: book === "bhagavad-gita" ? extractChapterNumber(title) : null,
+      };
+      const list = entriesByBook.get(book) ?? [];
+      list.push(entry);
+      entriesByBook.set(book, list);
+      pages.push({ entry, book, metadata, rawBody });
+    }
+  }
+  for (const list of entriesByBook.values()) {
+    list.sort((a, b) => (a.session ?? 0) - (b.session ?? 0));
+  }
+
+  for (const { entry, book, metadata, rawBody } of pages) {
+    const { slug, title, chapter } = entry;
+    const layered = metadata?.video_url && LAYERED_NOTE.test(rawBody);
+    if (!layered) {
       await writeMdx(
         path.join(CONTENT_DIR, `${slug}.mdx`),
         { title, description: LANGS.en.description(metadata?.duration) },
         await transformBody(rawBody, metadata, LANGS.en, null),
       );
-      const list = entriesByBook.get(book) ?? [];
-      list.push({
-        slug,
-        title,
-        session: extractSessionNumber(title),
-        chapter: book === "bhagavad-gita" ? extractChapterNumber(title) : null,
-      });
-      entriesByBook.set(book, list);
+      continue;
     }
+    const list = entriesByBook.get(book);
+    const position = list.indexOf(entry) + 1;
+    const bookInfo = BOOKS.find((b) => b.slug === book);
+    const bookUrl = `${sectionUrl}/${book}`;
+    const folder = book !== "bhagavad-gita" ? "" : chapter == null ? "/introduction" : `/chapter-${chapter}`;
+    await writeMdx(
+      path.join(CONTENT_DIR, `${slug}.mdx`),
+      {
+        title: metadata.short_title ?? title,
+        description: metadata.gist ?? LANGS.en.description(metadata.duration),
+      },
+      await transformLayeredLecture(rawBody, metadata, {
+        book:
+          book === "bhagavad-gita" && chapter != null
+            ? `${bookInfo.title} · Chapter ${chapter}`
+            : (bookInfo?.title ?? book),
+        bookHref: `${bookUrl}${folder}`,
+        progressLabel: `Lecture ${position} of ${list.length}`,
+        progress: position / list.length,
+        unit: shortLectureLabel(title),
+      }),
+    );
   }
   const total = [...entriesByBook.values()].reduce((n, l) => n + l.length, 0);
   if (total === 0) return 0;
 
   const dir = path.join(baseDir, CCD_SLUG);
-  const sectionUrl = `${urlPrefix}/${CCD_SLUG}`;
   const books = BOOKS.filter((b) => entriesByBook.has(b.slug)).sort(
     (a, b) => CCD_BOOKS.indexOf(a.slug) - CCD_BOOKS.indexOf(b.slug),
   );
@@ -1311,9 +1373,7 @@ async function syncChaitanyaCharanDas(baseDir, urlPrefix) {
 
   const backToSection = { title: `Back to ${CCD_TEACHER}`, href: sectionUrl };
   for (const book of books) {
-    const entries = entriesByBook
-      .get(book.slug)
-      .sort((a, b) => (a.session ?? 0) - (b.session ?? 0));
+    const entries = entriesByBook.get(book.slug);
     const bookDir = path.join(dir, book.slug);
     const bookUrl = `${sectionUrl}/${book.slug}`;
 
@@ -1406,6 +1466,351 @@ async function syncChaitanyaCharanDas(baseDir, urlPrefix) {
   return total;
 }
 
+// ---------- Layered lecture layout (HG Radheshyam Das section) ----------
+
+// HG Radheshyam Das's course books, in the order the site lists them.
+// A note written in the layered template (At a Glance + numbered sections) carries this marker.
+const LAYERED_NOTE = /^<!--\s*lecture-timeline\s*-->$/m;
+
+const RSD_BOOKS = ["isopanishad", "nectar-of-instruction", "bhagavad-gita", "nectar-of-devotion"];
+const TIME = String.raw`\d{1,2}:\d{2}(?::\d{2})?`;
+
+function timeToSeconds(time) {
+  return time.split(":").reduce((total, part) => total * 60 + Number(part), 0);
+}
+
+/** YouTube URL that starts playback at `time` ("04:00"). */
+function videoAt(videoUrl, time) {
+  const url = new URL(videoUrl);
+  url.searchParams.set("t", `${timeToSeconds(time)}s`);
+  return url.toString();
+}
+
+/** Plain text of a markdown/MDX fragment, for word counts and step labels. */
+function plainText(text) {
+  return text
+    .replace(/<[^>]+>/g, " ")
+    .replace(/[`*_]/g, "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * Numbered sections (`## 3. Title [18:00 – 24:00]`) get a stable `#sN` id and a watch link
+ * under the heading instead of the time range inside it; everything after the section's
+ * `<Takeaway>` (or `<InShort>`) is wrapped in `<SectionBody>` so Quick mode can fold it.
+ */
+function layerSections(body, videoUrl) {
+  const headingRe = new RegExp(
+    String.raw`^##\s+(\d+)\.\s+(.*?)\s*\[(${TIME})(?:\s*[–-]\s*(${TIME}))?\]\s*$`,
+  );
+  const lines = body.split("\n");
+  const out = [];
+  const segments = [];
+  let section = null;
+
+  const flush = () => {
+    if (!section) return;
+    const { lines: sectionLines } = section;
+    let split = -1;
+    for (const marker of ["</Takeaway>", "</InShort>"]) {
+      split = sectionLines.findIndex((l) => l.trim() === marker);
+      if (split !== -1) break;
+    }
+    const rest = sectionLines.slice(split + 1);
+    while (rest.length && rest[rest.length - 1].trim() === "") rest.pop();
+    out.push(...sectionLines.slice(0, split + 1));
+    if (rest.some((l) => l.trim() !== "")) {
+      out.push("", "<SectionBody>", "", ...rest, "", "</SectionBody>", "");
+    }
+    section = null;
+  };
+
+  for (const line of lines) {
+    const match = headingRe.exec(line);
+    if (match) {
+      flush();
+      const [, n, title, from, to] = match;
+      const id = `s${n}`;
+      segments.push({ n: Number(n), title: plainText(title), from, id });
+      out.push(
+        `## ${n}. ${title} [#${id}]`,
+        "",
+        `<SectionTime from="${from}"${to ? ` to="${to}"` : ""} href="${videoAt(videoUrl, from)}" />`,
+        "",
+      );
+      section = { lines: [] };
+      continue;
+    }
+    if (section && (/^#{1,2}\s/.test(line) || line.trim() === "---")) flush();
+    if (section) section.lines.push(line);
+    else out.push(line);
+  }
+  flush();
+  return { body: out.join("\n"), segments };
+}
+
+/** `` `04:00` `` / `` `04:00 – 06:00` `` -> clickable `<Ts>` chips; `time="04:00"` props get a `timeHref`. */
+function linkTimestamps(body, videoUrl) {
+  const inlineRe = new RegExp(String.raw`\`(${TIME})(?:\s*[–-]\s*(${TIME}))?\``, "g");
+  let inFence = false;
+  return body
+    .split("\n")
+    .map((line) => {
+      if (/^\s*```/.test(line)) inFence = !inFence;
+      if (inFence) return line;
+      return line
+        .replace(
+          inlineRe,
+          (_, from, to) =>
+            `<Ts t="${from}"${to ? ` to="${to}"` : ""} href="${videoAt(videoUrl, from)}" />`,
+        )
+        .replace(
+          new RegExp(String.raw`(<(?:Analogy|Story|Practice|Quote|QA)\b[^>]*?)\btime="(${TIME})"`, "g"),
+          (_, tag, time) => `${tag}time="${time}" timeHref="${videoAt(videoUrl, time)}"`,
+        );
+    })
+    .join("\n");
+}
+
+/** `**One-Line Argument Map:** a -> b -> c` -> `<ArgumentSteps>` (the argument is shown once). */
+function argumentSteps(body, lang) {
+  return body.replace(
+    /^\s*\*\*One-Line Argument Map:\*\*\s*(.+)$/m,
+    (_, chain) => {
+      const steps = chain
+        .split("->")
+        .map(plainText)
+        .filter(Boolean)
+        .map((step) => step.charAt(0).toUpperCase() + step.slice(1));
+      const label =
+        lang === "hi" ? `कक्षा ${steps.length} चरणों में` : `The class in ${steps.length} steps`;
+      return `**${label}**\n\n<ArgumentSteps steps={${JSON.stringify(steps)}} />`;
+    },
+  );
+}
+
+/** Wrap the `## At a Glance` / `## एक नज़र में` section (heading included) in the `<AtAGlance>` box. */
+function wrapAtAGlance(body) {
+  return body.replace(
+    /^(## (?:At a Glance|एक नज़र में)[ \t]*\n[\s\S]*?)(?=^---[ \t]*$|^## )/m,
+    (section) => `<AtAGlance>\n\n${section.trim()}\n\n</AtAGlance>\n\n`,
+  );
+}
+
+/** Give each `<Analogy>` an anchor id and build the revision deck that links back to them. */
+function analogyDeck(body) {
+  const items = [];
+  const withIds = body.replace(/<Analogy\b([^>]*)>/g, (tag, attrs) => {
+    const title = /\btitle="([^"]*)"/.exec(attrs)?.[1];
+    if (!title) return tag;
+    const id = `analogy-${items.length + 1}`;
+    const meaning = /\bmeaning="([^"]*)"/.exec(attrs)?.[1];
+    items.push({ id, title, ...(meaning ? { meaning } : {}) });
+    return `<Analogy id="${id}"${attrs}>`;
+  });
+  return withIds.replace(
+    /^<!--\s*analogy-deck\s*-->$/m,
+    items.length > 0 ? `<AnalogyDeck items={${JSON.stringify(items)}} />` : "",
+  );
+}
+
+// Layered-lecture components whose labels are localized through a `lang` prop.
+const LOCALIZED_COMPONENTS =
+  /<(Ts|SectionTime|LectureTimeline|InShort|Takeaway|Analogy|Story|Practice|Quote|QA|SectionBody|Deep)\b/g;
+
+/**
+ * Build a layered lecture page: hero, timeline, folded sections, linked timestamps, analogy deck.
+ * `hero` carries the series context: book, bookHref, progressLabel, progress (0–1), unit, and
+ * optionally translationHref/translationLabel.
+ */
+async function transformLayeredLecture(rawBody, metadata, hero, lang = "en") {
+  const videoUrl = metadata.video_url;
+  let body = stripVerificationFlags(stripLeadingHeading(rawBody));
+  body = commentOutSourceNote(body);
+  const readMinutes = Math.max(1, Math.round(plainText(body).split(" ").length / 200));
+
+  const layered = layerSections(body, videoUrl);
+  body = linkTimestamps(layered.body, videoUrl);
+  body = argumentSteps(body, lang);
+  body = analogyDeck(body);
+  body = body.replace(
+    /^<!--\s*lecture-timeline\s*-->$/m,
+    `<LectureTimeline duration=${yamlString(metadata.duration ?? "0:00")} segments={${JSON.stringify(layered.segments)}} />`,
+  );
+  body = wrapAtAGlance(body);
+  if (lang !== "en") body = body.replace(LOCALIZED_COMPONENTS, `<$1 lang="${lang}"`);
+  body = await injectVerses(body);
+  body = injectVedabaseEmbeds(body);
+
+  const props = [
+    `book=${yamlString(hero.book)}`,
+    `bookHref="${hero.bookHref}"`,
+    `progressLabel=${yamlString(hero.progressLabel)}`,
+    `progress={${hero.progress}}`,
+    `unit=${yamlString(hero.unit)}`,
+    `teacher=${yamlString(metadata.speaker ?? TEACHER_NAME)}`,
+    `videoUrl="${videoUrl}"`,
+    metadata.duration && `duration="${metadata.duration}"`,
+    metadata.date && `date="${metadata.date}"`,
+    `readMinutes={${readMinutes}}`,
+    lang !== "en" && `lang="${lang}"`,
+    hero.translationHref && `translationHref="${hero.translationHref}"`,
+    hero.translationLabel && `translationLabel=${yamlString(hero.translationLabel)}`,
+  ].filter(Boolean);
+  return `<LectureHero ${props.join(" ")} />\n\n${body.trim()}`;
+}
+
+// Verse count of each Bhagavad-gītā chapter, for a lecture's "Verses a–b of n" progress.
+const BG_VERSE_COUNTS = [46, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 35, 27, 20, 24, 28, 78];
+
+/** Series context for a layered HG Adishyam Prabhuji lecture: chapter link and verse progress. */
+function bgLectureHero(title, lang, { isIntroduction, introTotal, counterpartSlug }) {
+  const hi = lang === "hi";
+  const bookName = hi ? "भगवद्गीता यथारूप" : "Bhagavad-gītā As It Is";
+  const translation = counterpartSlug
+    ? { translationHref: `/docs/${counterpartSlug}`, translationLabel: LANGS[lang].switchLabel }
+    : {};
+  const unit = shortLectureLabel(title);
+  const day = extractDayNumber(title);
+  if (isIntroduction) {
+    return {
+      book: `${bookName} · ${hi ? "परिचय" : "Introduction"}`,
+      bookHref: `/docs/${lang}/bhagavad-gita/introduction`,
+      progressLabel: hi ? `परिचय कक्षा ${day} / ${introTotal}` : `Introduction ${day} of ${introTotal}`,
+      progress: day / introTotal,
+      unit,
+      ...translation,
+    };
+  }
+  const range = /BG\s*(\d+)\.(\d+)(?:\s*[-–]\s*(?:\d+\.)?(\d+))?/.exec(title);
+  const chapter = Number(range?.[1] ?? extractChapterNumber(title));
+  const first = Number(range?.[2] ?? 1);
+  const last = Number(range?.[3] ?? first);
+  const count = BG_VERSE_COUNTS[chapter - 1];
+  const verses = first === last ? `${first}` : `${first}–${last}`;
+  return {
+    book: `${bookName} · ${hi ? `अध्याय ${chapter}` : `Chapter ${chapter}`}`,
+    bookHref: `/docs/${lang}/bhagavad-gita/chapter-${chapter}`,
+    progressLabel: hi ? `श्लोक ${verses} / ${count}` : `Verses ${verses} of ${count}`,
+    progress: last / count,
+    unit,
+    ...translation,
+  };
+}
+
+/**
+ * Sync the HG Radheshyam Das section: outputs/radheshyam-das/<book>/<lecture>/notes/*.md become
+ * `/docs/radheshyam-das-<slug>` layered lecture pages, with a private sidebar folder per book.
+ * Lecture order and totals come from `outputs/radheshyam-das/catalog.json` + each `metadata.json`.
+ */
+async function syncRadheshyamDas(baseDir, urlPrefix) {
+  if (!(await pathExists(RSD_DIR))) return 0;
+  const catalog = JSON.parse(await readFile(path.join(RSD_DIR, "catalog.json"), "utf8"));
+  const sectionUrl = `${urlPrefix}/${RSD_SLUG}`;
+  const groups = await findNoteGroups(RSD_DIR);
+  const entriesByBook = new Map();
+
+  for (const group of groups) {
+    const metadata = await loadMetadata(group.parentDir);
+    if (!metadata?.video_url) continue;
+    const bookSlug = path.relative(RSD_DIR, group.parentDir).split(path.sep)[0];
+    const book = BOOKS.find((b) => b.slug === bookSlug);
+    const total = catalog.books[bookSlug]?.lectures.length ?? metadata.sequence;
+    for (const file of group.files.filter((f) => !f.endsWith(".hi.md"))) {
+      const rawBody = await readFile(path.join(group.notesDir, file), "utf8");
+      const baseName = file.replace(/\.md$/, "").replace(/-notes$/, "");
+      const slug = slugify(`${RSD_SLUG}-${baseName}`);
+      const title = metadata.short_title ?? metadata.title;
+      await writeMdx(
+        path.join(CONTENT_DIR, `${slug}.mdx`),
+        { title, description: metadata.gist ?? metadata.title },
+        await transformLayeredLecture(rawBody, metadata, {
+          book: book?.title ?? bookSlug,
+          bookHref: `${sectionUrl}/${bookSlug}`,
+          progressLabel: `Lecture ${metadata.sequence} of ${total}`,
+          progress: metadata.sequence / total,
+          unit: metadata.unit_label ?? "",
+        }),
+      );
+      const list = entriesByBook.get(bookSlug) ?? [];
+      list.push({
+        slug,
+        sequence: metadata.sequence,
+        label: `${String(metadata.sequence).padStart(2, "0")} · ${metadata.unit_label ?? title}`,
+        title,
+        gist: metadata.gist,
+      });
+      entriesByBook.set(bookSlug, list);
+    }
+  }
+  const count = [...entriesByBook.values()].reduce((n, l) => n + l.length, 0);
+  if (count === 0) return 0;
+
+  const dir = path.join(baseDir, RSD_SLUG);
+  const books = BOOKS.filter((b) => entriesByBook.has(b.slug)).sort(
+    (a, b) => RSD_BOOKS.indexOf(a.slug) - RSD_BOOKS.indexOf(b.slug),
+  );
+  await writeMdx(
+    path.join(dir, "index.mdx"),
+    {
+      title: RSD_TEACHER,
+      description: `Bhakti Shastri lecture notes by ${RSD_TEACHER}, organized by book.`,
+    },
+    [
+      `Bhakti Shastri lectures by ${RSD_TEACHER}, from [radheshyamdas.com](${catalog.source}).`,
+      "",
+      "<BookGrid>",
+      ...books.map((b) => {
+        const total = catalog.books[b.slug]?.lectures.length ?? 0;
+        return `  <BookCard href="${sectionUrl}/${b.slug}" title={${yamlString(b.title)}} cover="${b.cover}" alt={${yamlString(b.alt)}} status="${entriesByBook.get(b.slug).length} of ${total} lecture notes" available={true} />`;
+      }),
+      "</BookGrid>",
+      "",
+      "<Cards>",
+      `  <Card title="Back to Book Library" href="${urlPrefix}" />`,
+      "</Cards>",
+    ],
+  );
+  await writeMetaFile(dir, {
+    title: RSD_TEACHER,
+    icon: "private",
+    pages: books.map((b) => b.slug),
+  });
+
+  for (const book of books) {
+    const entries = entriesByBook.get(book.slug).sort((a, b) => a.sequence - b.sequence);
+    const bookDir = path.join(dir, book.slug);
+    await writeMdx(
+      path.join(bookDir, "index.mdx"),
+      {
+        title: book.title,
+        description: `${RSD_TEACHER}'s lectures on ${book.title}, in the order they were taught.`,
+      },
+      [
+        `<BookCover src="${book.cover}" alt={${yamlString(book.alt)}} />`,
+        "",
+        "<Cards>",
+        ...entries.map(
+          (e) =>
+            `  <Card title={${yamlString(e.label)}} description={${yamlString(e.gist ?? e.title)}} href="/docs/${e.slug}" />`,
+        ),
+        "</Cards>",
+        "",
+        "<Cards>",
+        `  <Card title={${yamlString(`Back to ${RSD_TEACHER}`)}} href="${sectionUrl}" />`,
+        "</Cards>",
+      ],
+    );
+    await writeMetaFile(bookDir, {
+      title: book.title,
+      pages: entries.map((e) => `[${e.label}](/docs/${e.slug})`),
+    });
+  }
+  return count;
+}
+
 async function main() {
   await rm(CONTENT_DIR, { recursive: true, force: true });
   await mkdir(CONTENT_DIR, { recursive: true });
@@ -1415,6 +1820,9 @@ async function main() {
     : [];
   const entriesByLang = { en: [], hi: [] };
   let pageCount = 0;
+  const isIntroductionGroup = (group) =>
+    path.relative(OUTPUTS_DIR, group.parentDir).split(path.sep).includes("introduction");
+  const introTotal = groups.filter(isIntroductionGroup).length;
 
   for (const group of groups) {
     const metadata = await loadMetadata(group.parentDir);
@@ -1432,18 +1840,29 @@ async function main() {
         (lang === "hi" ? metadata?.title_hi : metadata?.title) ??
         firstHeading(rawBody) ??
         baseName;
-      const description = strings.description(metadata?.duration);
+      const isIntroduction = isIntroductionGroup(group);
+      const layered = metadata?.video_url && LAYERED_NOTE.test(rawBody);
+      const gist = lang === "hi" ? metadata?.gist_hi : metadata?.gist;
+      const pageTitle = (lang === "hi" ? metadata?.short_title_hi : metadata?.short_title) ?? title;
+      const description = (layered && gist) || strings.description(metadata?.duration);
 
       const frontmatter = [
         "---",
-        `title: ${yamlString(title)}`,
+        `title: ${yamlString(layered ? pageTitle : title)}`,
         `description: ${yamlString(description)}`,
         "---",
         "",
       ].join("\n");
 
-      const content = `${frontmatter}${await transformBody(rawBody, metadata, strings, counterpartSlug)}\n`;
-      await writeFile(path.join(CONTENT_DIR, `${slug}.mdx`), content, "utf8");
+      const body = layered
+        ? await transformLayeredLecture(
+            rawBody,
+            metadata,
+            bgLectureHero(title, lang, { isIntroduction, introTotal, counterpartSlug }),
+            lang,
+          )
+        : await transformBody(rawBody, metadata, strings, counterpartSlug);
+      await writeFile(path.join(CONTENT_DIR, `${slug}.mdx`), `${frontmatter}${body}\n`, "utf8");
       pageCount++;
 
       entriesByLang[lang].push({
@@ -1451,10 +1870,7 @@ async function main() {
         title,
         day: extractDayNumber(title),
         chapter: extractChapterNumber(title),
-        isIntroduction: path
-          .relative(OUTPUTS_DIR, group.parentDir)
-          .split(path.sep)
-          .includes("introduction"),
+        isIntroduction,
       });
     }
   }
@@ -1519,11 +1935,18 @@ async function main() {
   );
   pageCount += ccdPageCount;
 
+  const rsdPageCount = await syncRadheshyamDas(
+    path.join(CONTENT_DIR, LANGS.en.dir),
+    `/docs/${LANGS.en.dir}`,
+  );
+  pageCount += rsdPageCount;
+
   await writeRootLanding(
     [...entriesByChapter.keys()].sort((a, b) => a - b),
     otherEntries.length > 0,
     examEntries.en.length > 0,
     ccdPageCount > 0,
+    rsdPageCount > 0,
   );
   await writeBookLibrary(
     path.join(CONTENT_DIR, LANGS.en.dir),
@@ -1533,6 +1956,7 @@ async function main() {
     otherEntries,
     examEntries.en,
     ccdPageCount > 0,
+    rsdPageCount > 0,
   );
   await writeHindiLibrary(
     path.join(CONTENT_DIR, LANGS.hi.dir),
@@ -1543,7 +1967,7 @@ async function main() {
   );
 
   console.log(
-    `Synced ${pageCount} note page(s) (${entries.length} lecture(s), ${pageCount - entries.length - otherEntries.length - examPageCount - ccdPageCount} translated, ${ccdPageCount} ${CCD_TEACHER} lecture(s), ${otherEntries.length} other session(s), ${examPageCount} exam Q&A page(s)) into ${path.relative(WEB_ROOT, CONTENT_DIR)}/`,
+    `Synced ${pageCount} note page(s) (${entries.length} lecture(s), ${pageCount - entries.length - otherEntries.length - examPageCount - ccdPageCount - rsdPageCount} translated, ${ccdPageCount} ${CCD_TEACHER} lecture(s), ${rsdPageCount} ${RSD_TEACHER} lecture(s), ${otherEntries.length} other session(s), ${examPageCount} exam Q&A page(s)) into ${path.relative(WEB_ROOT, CONTENT_DIR)}/`,
   );
 }
 

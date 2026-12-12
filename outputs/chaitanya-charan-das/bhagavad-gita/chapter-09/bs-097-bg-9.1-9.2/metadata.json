@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-097-bg-9.1-9.2-notes-source.md",
   "notes_path": "notes/bs-097-bg-9.1-9.2-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 9.1 – 9.2 · Why is bhakti the king of knowledge?",
+  "gist": "Chapter 9 glorifies Kṛṣṇa and the path of devotion, given to the non-envious; this king of knowledge removes what a bomb cannot, purifies sin's seeds and desires, is directly experienced, and is joyful and eternal."
 }

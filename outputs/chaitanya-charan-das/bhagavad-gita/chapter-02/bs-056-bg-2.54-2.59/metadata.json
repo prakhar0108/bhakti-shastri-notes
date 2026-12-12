@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-056-bg-2.54-2.59-notes-source.md",
   "notes_path": "notes/bs-056-bg-2.54-2.59-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.54 – 2.59 · How Does the Steady-Minded Person Live?",
+  "gist": "Arjuna asks four serious questions about the sthita-prajña; Kṛṣṇa answers: give up mind-born desires, not happiness, stay steady in pleasure and pain without apathy, and treat sense restraint as only the beginning — the higher taste of Kṛṣṇa ends the craving."
 }

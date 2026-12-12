@@ -2,369 +2,521 @@
 
 > **Source note:** Lecture commentary below is condensed only from the extracted transcript; exact Sanskrit is not reconstructed from memory, and uncertain wording remains flagged for audio verification. Each shloka's Sanskrit, transliteration, word-for-word meanings, and translation are separately verified against [vedabase.io](https://vedabase.io/en/library/bg/) (Bhaktivedanta VedaBase™, Bhagavad-gītā As It Is, © Bhaktivedanta Book Trust International, Inc.) rather than the transcript.
 
----
+## At a Glance
 
-## Class Snapshot & One-Line Argument Map
+**Five things to remember from this class**
 
-- **Class Snapshot:** The class covers Bhagavad-gita Chapter 3, Verses 20 through 25, explaining why even a self-realized person should continue prescribed work for _loka-saṅgraha_, how leaders teach through conduct, and how identical outward work differs according to consciousness. [03:20 – 01:05:57]
-- **One-Line Argument Map:** Janaka and other realized kings attained perfection through duty and protected society by example -> every person's conduct influences others, so leadership requires character as well as position -> Krishna Himself works attentively despite having nothing to gain -> neglect by leaders produces imitation and social disorder -> therefore the learned act like ordinary workers externally, but without attachment and for _loka-saṅgraha_.
+1. **Perfection does not require leaving responsible work.** Janaka and other saintly kings attained perfection through duty and kept acting for _loka-saṅgraha_ `08:00 – 17:24`.
+2. **Leadership begins with conduct, not title.** People follow the standard the great set by behaviour; position without disposition is the most dangerous combination `17:54 – 24:58`.
+3. **Ask “How can I best serve in every situation?”** Everyone leads at some scale — improve your own contribution instead of becoming only a critic `26:35 – 33:38`.
+4. **Kṛṣṇa works — attentively — with nothing to gain.** Even a moment of negligence at the top becomes everyone's precedent; inattention is the “mother of all offenses” `39:57 – 51:20`.
+5. **Follow, don't imitate; change the consciousness, not the task.** Follow the Lord's teachings, never copy extraordinary acts; the learned do the same work as the attached, but without attachment `56:29 – 01:05:57`.
 
----
+<!-- lecture-timeline -->
 
-## Continuity & Recap from Preceding Class (BG 3.1 – 3.19) [03:20 – 07:18]
-
-- Arjuna feared that work necessarily creates bondage and perpetuates the karmic cycle.
-- **BG 3.1–3.9:** Krishna instructed him to work without selfish desire; action performed in _niṣkāma karma-yoga_ does not bind.
-- **BG 3.10–3.16:** If one cannot yet act without desire, one should follow regulated sacrificial work rather than abandon duty.
-- **BG 3.17–3.18:** A self-satisfied, self-realized person has no personal obligation and neither gains by action nor loses by inaction.
-- **BG 3.19:** Krishna nevertheless concludes with _tasmāt_: Arjuna should constantly perform prescribed duty without attachment.
-- The present section answers the next objection: even if one is qualified for _jñāna-yoga_ and personally has nothing to achieve, one should still work to guide others.
+**One-Line Argument Map:** Janaka and other realized kings attained perfection through duty and protected society by example (3.20) -> every person's conduct influences others, so leadership requires character as well as position (3.21) -> Kṛṣṇa Himself works attentively despite having nothing to gain (3.22–3.23) -> neglect by leaders produces imitation and social disorder (3.24) -> therefore the learned act like ordinary workers externally, but without attachment and for loka-saṅgraha (3.25)
 
 ---
 
-## Shloka-Wise Notes & Analytical Commentary
+## 1. Recap: from BG 3.1 to 3.19 [03:20 – 07:18]
 
-### Bhagavad-gita 3.20 [07:22 – 17:24]
+<InShort>
+
+Arjuna feared that work necessarily binds. Kṛṣṇa has answered in stages, and the present section takes up the next objection: even one qualified for _jñāna-yoga_, with nothing personal to achieve, should still work to guide others.
+
+</InShort>
+
+<Takeaway>
+
+Whatever Arjuna's level — desireful, unable to act selflessly, or fully self-satisfied — Kṛṣṇa's conclusion (_tasmāt_) is to keep performing prescribed duty without attachment.
+
+</Takeaway>
+
+- **Arjuna's fear** — that work necessarily creates bondage and perpetuates the karmic cycle.
+- **BG 3.1–3.9** — work without selfish desire; action performed in _niṣkāma karma-yoga_ does not bind.
+- **BG 3.10–3.16** — if one cannot yet act without desire, follow regulated sacrificial work rather than abandon duty.
+- **BG 3.17–3.18** — a self-satisfied, self-realized person has no personal obligation and neither gains by action nor loses by inaction.
+- **BG 3.19** — Kṛṣṇa nevertheless concludes with _tasmāt_: constantly perform prescribed duty without attachment.
+- **The next objection** — even if one is qualified for _jñāna-yoga_ and personally has nothing to achieve, one should still work to guide others.
+
+---
+
+## 2. BG 3.20 — Janaka: perfection through duty [07:22 – 17:24]
 
 <!-- verse:3.20 -->
 
-**Context.** Arjuna may wonder whether anyone has actually attained perfection while remaining active. Krishna answers with Janaka and other _rāja-ṛṣis_: they attained complete perfection through prescribed work and continued acting for _loka-saṅgraha_. [07:35 – 09:33]
+<InShort>
 
-**Key Terms Explained by the Teacher**
+Has anyone actually reached perfection while staying active? Kṛṣṇa answers with Janaka and other _rāja-ṛṣis_: they attained complete perfection through prescribed work and kept acting for _loka-saṅgraha_ `07:35 – 09:33`.
 
-- _Karmaṇā_: Through work. The teacher emphasizes that perfection is not restricted to external renunciation. [07:56 – 08:09]
-- _Saṁsiddhim_: Complete or highest perfection. [08:00 – 08:09]
-- _Janakādayaḥ_: Janaka and others; the plural broadens the evidence beyond one exceptional king. [08:13 – 08:38]
-- _Loka-saṅgraham_: Acting to hold society together and present a proper example for people in general. [08:41 – 09:33]
+</InShort>
 
-#### Janaka broadens Arjuna's conception [09:09 – 09:33]
+<Takeaway>
 
-Janaka, the father of Sita, did not abandon royal duties. He and many other saintly kings attained perfection while acting without selfish attachment. Krishna therefore directs Arjuna to remain in his own prescribed work.
+Perfection does not require abandoning responsible action. Like Janaka, cultivate a higher spiritual connection, do prescribed duty without selfish attachment, and act for the welfare and guidance of others `08:00 – 17:24`.
 
-#### Negative frustration is not spiritual qualification [09:37 – 12:28]
+</Takeaway>
 
-Temporary disgust with worldly difficulty is unstable. The teacher distinguishes such frustration from genuine spiritual attraction:
+**Key terms explained by the teacher**
 
-- Conflict at home, pressure at work, dismissal from a job, or a failed relationship can produce an impulse to leave everything.
-- Mere aversion to difficulty is insufficient for renunciation.
-- Stability requires positive attraction to Krishna, not only hatred of material inconvenience.
-- Until the heart is purified, one should not prematurely abandon prescribed work.
+- **_Karmaṇā_** — through work; perfection is not restricted to external renunciation `07:56 – 08:09`.
+- **_Saṁsiddhim_** — complete or highest perfection `08:00 – 08:09`.
+- **_Janakādayaḥ_** — Janaka and others; the plural broadens the evidence beyond one exceptional king `08:13 – 08:38`.
+- **_Loka-saṅgraham_** — acting to hold society together and present a proper example for people in general `08:41 – 09:33`.
 
-#### Spiritual priority makes detachment possible [12:32 – 16:58]
+**Janaka broadens Arjuna's conception** `09:09 – 09:33`
 
-- The conditioned soul readily becomes attached even to small habits.
-- Deliberate time for chanting, hearing, and spiritual practice creates a higher connection.
-- Detachment does not arise automatically; it grows from this higher connection.
-- Material and spiritual duties both have a place, but balance begins by making spiritual life the first priority. Only then can material life be ordered around it.
-- Janaka represents this integration: spiritually connected, socially responsible, and unattached to the fruits of royal duty.
+- Janaka, the father of Sītā, did not abandon royal duties. He and many other saintly kings attained perfection while acting without selfish attachment, so Kṛṣṇa directs Arjuna to remain in his own prescribed work.
 
-<Callout type="idea" title="Takeaway">
-Perfection does not require abandoning responsible action. Like Janaka and other saintly kings, one should cultivate a higher spiritual connection, perform prescribed duty without selfish attachment, and act for the welfare and guidance of others. [08:00 – 17:24]
-</Callout>
+**Negative frustration is not spiritual qualification** `09:37 – 12:28`
+
+- **The impulse to leave** — conflict at home, pressure at work, dismissal from a job or a failed relationship can produce an impulse to leave everything.
+- **Aversion is not enough** — temporary disgust with worldly difficulty is unstable; mere aversion is insufficient for renunciation.
+- **Positive attraction** — stability requires positive attraction to Kṛṣṇa, not only hatred of material inconvenience.
+- **Not prematurely** — until the heart is purified, one should not abandon prescribed work.
+
+<Practice title="Make spiritual life the first priority" time="12:32">
+
+- **Attachment comes easily** — the conditioned soul readily becomes attached even to small habits.
+- **Make deliberate time** — set aside time for chanting, hearing and spiritual practice; this creates a higher connection.
+- **Detachment grows from it** — detachment does not arise automatically; it grows from this higher connection.
+- **Then order the rest** — material and spiritual duties both have a place, but balance begins by making spiritual life the first priority; only then can material life be ordered around it.
+- **Janaka's integration** — spiritually connected, socially responsible, and unattached to the fruits of royal duty.
+
+</Practice>
 
 ---
 
-### Bhagavad-gita 3.21 [17:32 – 39:26]
+## 3. BG 3.21 — People follow the standard the great set [17:32 – 26:24]
 
 <!-- verse:3.21 -->
 
-**Context.** Krishna states the general principle behind Janaka's conduct: people imitate the actions of those they regard as great, and the standards leaders establish through behavior become society's standards. [17:49 – 18:51]
+<InShort>
 
-**Key Terms Explained by the Teacher**
+Kṛṣṇa states the principle behind Janaka's conduct: people imitate those they regard as great, and the standards leaders set by behaviour become society's standards `17:49 – 18:51`. So leadership needs character as well as position, and teaching needs practice.
 
-- _Yad yad ācarati_: Whatever conduct or behavior a person performs. [17:54 – 18:08]
-- _Śreṣṭhaḥ_: A great or leading person. [18:08 – 18:11]
-- _Pramāṇam_: The standard established through one's own conduct. [18:28 – 18:44]
-- _Anuvartate_: Others follow or reproduce that standard. [18:44 – 18:51]
+</InShort>
 
-#### No action is isolated [18:54 – 21:25]
+<Takeaway>
 
-Our conduct affects other people. The teacher says a society can be judged by its heroes because people reproduce what their heroes normalize. When public admiration shifts from character to money, glamour, or popularity, society's practical definition of success also shifts.
+Leadership begins with conduct, not title — no action is isolated, and teaching has full force only when the teacher practises it `21:46 – 26:24`.
 
-#### Leadership as position and disposition [21:46 – 24:58]
+</Takeaway>
 
-The teacher presents four combinations:
+**Key terms explained by the teacher**
 
-1. **No position and no disposition:** The person lacks both formal influence and exemplary character; the damage is comparatively limited.
-2. **Position without disposition:** The person holds administrative, political, or spiritual authority but lacks the corresponding character; this is the most dangerous category.
-3. **Disposition without position:** The person has no formal office but lives with exemplary character; this is an ideal foundation.
-4. **Position with disposition:** Formal influence and exemplary character are united; this produces the greatest positive effect.
+- **_Yad yad ācarati_** — whatever conduct or behaviour a person performs `17:54 – 18:08`.
+- **_Śreṣṭhaḥ_** — a great or leading person `18:08 – 18:11`.
+- **_Pramāṇam_** — the standard established through one's own conduct `18:28 – 18:44`.
+- **_Anuvartate_** — others follow or reproduce that standard `18:44 – 18:51`.
 
-Every person leads at some scale because everyone influences family members, peers, dependents, or people they guide.
+**No action is isolated** `18:54 – 21:25`
 
-#### Practice gives force to teaching [25:01 – 26:24]
+- **Conduct affects others** — our conduct affects other people.
+- **Judge a society by its heroes** — people reproduce what their heroes normalize.
+- **Shifting admiration** — when public admiration shifts from character to money, glamour or popularity, society's practical definition of success shifts too.
 
-In the story of the boy who ate too much jaggery, a saint asked the mother to return after ten days. Only after giving up jaggery himself did he instruct the boy. The principle is that teaching lacks full force when the teacher does not practice it.
+<Analogy title="Position and disposition" meaning="Influence is healthiest when authority and character unite; authority without character is most dangerous" time="21:46">
 
-#### Replace criticism with responsible contribution [26:35 – 33:38]
+1. **No position, no disposition** — neither formal influence nor exemplary character; the damage is comparatively limited.
+2. **Position without disposition** — administrative, political or spiritual authority without the matching character; the most dangerous category.
+3. **Disposition without position** — no formal office but exemplary character; an ideal foundation.
+4. **Position with disposition** — formal influence and exemplary character united; the greatest positive effect.
 
-- The teacher cites a survey according to which even a very introverted person influences at least 10,000 people in a lifetime, so this principle is not limited to those holding formal leadership. [26:35 – 27:04]
-- People are quick to criticize managers, teachers, temple leaders, and other authorities while overlooking their own influence.
-- Each person moves among three roles: leader, equal, and subordinate.
-- Growth comes from asking:
-  - As a leader, how well am I serving those entrusted to me?
-  - As an equal, how good a friend and collaborator am I?
-  - As a subordinate, how well am I serving and cooperating?
-- The teacher relates that when Radheshyam Prabhu asked Radhanath Maharaja what the foundational principle for handling so many situations and people should be, the answer was: “How can I best serve in every situation?” [29:39 – 30:08]
-- No material management system, mutual understanding, or leader is perfect. Krishna alone perfectly understands every living being. Therefore, one should improve one's own contribution instead of becoming only a critic. [30:18 – 33:38]
+</Analogy>
 
-#### The power of example [33:45 – 39:26]
+- **Everyone leads** — every person leads at some scale, because everyone influences family members, peers, dependents or people they guide `21:46 – 24:58`.
 
-- The teacher's retelling of Lakshmi choosing her husband illustrates how a fault-finding outlook can identify limitations everywhere; even Krishna is criticized by the envious. [33:45 – 34:50]
-- The greatest gift parents give children is not wealth, toys, or education, but their example. [35:09 – 35:39]
-- An _ācārya_ teaches by conduct. A leader who smokes cannot effectively teach the public to stop smoking. [36:07 – 37:19]
-- Role models should be chosen by generosity over wealth, character over charisma, and integrity over popularity. The acharyas, Six Goswamis, and Srila Prabhupada are offered as spiritual role models. [37:32 – 38:49]
-- Even when change is not immediately visible, every choice leaves an impression on the person making it. [38:52 – 39:26]
+<Story title="The saint and the jaggery" time="25:01">
 
-<Callout type="idea" title="Takeaway">
-Leadership begins with conduct, not title. Because every person influences others, the practical question in every role is not merely “What is wrong with the leader?” but “How can I best serve and set a standard worth following?” [21:46 – 39:26]
-</Callout>
+A mother brought a boy who ate too much jaggery to a saint, who asked her to return after ten days. Only after giving up jaggery himself did he instruct the boy. Teaching lacks full force when the teacher does not practise it.
+
+</Story>
 
 ---
 
-### Bhagavad-gita 3.22 [39:37 – 45:52]
+## 4. Every role leads: serve, don't just criticize [26:35 – 39:26]
+
+<InShort>
+
+Since even an introvert influences thousands, the teacher turns from criticizing leaders to improving one's own contribution in every role — leader, equal, subordinate — and to choosing role models by character.
+
+</InShort>
+
+<Takeaway>
+
+The practical question in every role is not merely “What is wrong with the leader?” but “How can I best serve and set a standard worth following?” `21:46 – 39:26`.
+
+</Takeaway>
+
+**Replace criticism with responsible contribution** `26:35 – 33:38`
+
+- **Ten thousand people** — the teacher cites a survey according to which even a very introverted person influences at least 10,000 people in a lifetime, so the principle is not limited to formal leaders `26:35 – 27:04`.
+- **Quick to criticize** — people readily criticize managers, teachers, temple leaders and other authorities while overlooking their own influence.
+
+<Practice title="Three roles, three questions" time="26:35">
+
+Each person moves among three roles. Growth comes from asking:
+
+- **As a leader** — how well am I serving those entrusted to me?
+- **As an equal** — how good a friend and collaborator am I?
+- **As a subordinate** — how well am I serving and cooperating?
+
+</Practice>
+
+<Quote by="Radhanath Maharaja, as related by the teacher" time="29:39">
+
+How can I best serve in every situation?
+
+</Quote>
+
+- **The context** — Radheshyam Prabhu asked Radhanath Maharaja what the foundational principle for handling so many situations and people should be; this was the answer `29:39 – 30:08`.
+- **No perfect system** — no material management system, mutual understanding or leader is perfect; Kṛṣṇa alone perfectly understands every living being. So improve your own contribution instead of becoming only a critic `30:18 – 33:38`.
+
+**The power of example** `33:45 – 39:26`
+
+<Story title="Lakṣmī chooses her husband" time="33:45">
+
+The teacher's retelling of Lakṣmī choosing her husband shows how a fault-finding outlook can find limitations everywhere; even Kṛṣṇa is criticized by the envious.
+
+</Story>
+
+- **Parents' greatest gift** — not wealth, toys or education, but their example `35:09 – 35:39`.
+- **The _ācārya_** — teaches by conduct; a leader who smokes cannot effectively teach the public to stop smoking `36:07 – 37:19`.
+- **Choosing role models** — generosity over wealth, character over charisma, integrity over popularity. The ācāryas, the Six Gosvāmīs and Śrīla Prabhupāda are offered as spiritual role models `37:32 – 38:49`.
+- **Every choice leaves an impression** — even when change is not immediately visible, every choice leaves an impression on the one making it `38:52 – 39:26`.
+
+---
+
+## 5. BG 3.22–3.23 — Kṛṣṇa works, and works attentively [39:37 – 51:20]
 
 <!-- verse:3.22 -->
-
-**Context.** Krishna now gives His own example. Arjuna may claim that a purified person has no need to work, but Krishna has no prescribed obligation, unfulfilled desire, or need in any world, and He still remains engaged in duty. [39:57 – 42:15]
-
-**Key Terms Explained by the Teacher**
-
-- _Kartavyam_: Prescribed duty. Duties apply according to social and spiritual position, but Krishna is under no such obligation. [40:24 – 40:55]
-- _Triṣu lokeṣu_: In the three worlds; the teacher expands this as all planetary realms. [40:55 – 41:03]
-- _Anavāptam_: Nothing Krishna desires remains unattained. [41:03 – 41:18]
-- _Avāptavyam_: Nothing remains that Krishna needs to obtain. [41:18 – 42:05]
-- _Varta eva ca karmaṇi_: Nevertheless, Krishna remains engaged in work. [42:05 – 42:13]
-
-#### Krishna's answer to the qualified renunciant [42:13 – 43:20]
-
-Arjuna remains a king and kshatriya with obligations to protect dharma. If he abandons the battlefield, less-qualified people may copy the external renunciation without possessing his qualification. Krishna's own conduct shows that freedom from personal need does not cancel responsibility to set a proper example.
-
-#### The Supreme has nothing to achieve [43:23 – 45:24]
-
-Drawing from the purport, the teacher describes Krishna as:
-
-- The controller of all controllers.
-- The supreme object of worship among all worshipable beings.
-- The protector and maintainer of all.
-- One with no equal or superior.
-- One whose manifold energies act naturally, without any deficiency that He must remedy through work.
-
-<Callout type="idea" title="Takeaway">
-The highest freedom from personal need does not imply careless inactivity. Krishna has no prescribed duty and nothing to obtain, yet He works to establish dharma and guide those who naturally follow authority. [40:24 – 45:52]
-</Callout>
-
----
-
-### Bhagavad-gita 3.23 [45:55 – 51:20]
-
 <!-- verse:3.23 -->
 
-**Context.** Krishna explains the consequence if He were ever to stop carefully performing duty: all people would follow His path. The greater the authority, the more consequential even a moment of negligence becomes. [46:05 – 47:11]
+<InShort>
 
-**Key Terms Explained by the Teacher**
+Kṛṣṇa gives His own example: He has no prescribed duty, unmet desire or need in any world, yet He remains engaged in work (3.22). If He ever stopped carefully performing duty, all people would follow His path (3.23).
 
-- _Yadi_: If. [46:05 – 46:16]
-- _Na varteyam_: If Krishna did not remain engaged. [46:16 – 46:22]
-- _Jātu_: At any time, even momentarily in the teacher's explanation. [49:59 – 50:11]
-- _Atandritaḥ_: Attentive, alert, and free from laziness or drowsy negligence. [46:22 – 46:40]
-- _Mama vartma anuvartante_: People would follow Krishna's path. [46:40 – 46:55]
+</InShort>
 
-#### Krishna's attentive household example [47:11 – 47:55]
+<Takeaway>
 
-The teacher recalls Narada Muni's visit to Krishna's palaces in Dvaraka. Krishna was seen carrying out appropriate household and royal responsibilities in every setting, demonstrating attentive engagement rather than indifference.
+The highest freedom from personal need does not mean careless inactivity — Kṛṣṇa works to establish dharma and guide those who follow authority `40:24 – 45:52`; and responsible action must be attentive, protected one choice at a time `46:22 – 51:20`.
 
-#### Drowsiness as a picture of inattention [47:59 – 49:55]
+</Takeaway>
 
-- A fully sleeping driver will stop; a fully alert driver can proceed.
-- The dangerous state is _tandrā_: neither fully asleep nor fully awake.
-- The teacher applies this to devotional practice: inattentive chanting, hearing, service, dealings with devotees, and reception of the spiritual master's instruction all become vulnerable to offense.
-- Inattention is described in the lecture as the “mother of all offenses.” [49:19 – 49:55]
+**Key terms explained by the teacher — BG 3.22**
 
-#### Maya asks for one moment at a time [49:59 – 51:20]
+- **_Kartavyam_** — prescribed duty; duties apply according to social and spiritual position, but Kṛṣṇa is under no such obligation `40:24 – 40:55`.
+- **_Triṣu lokeṣu_** — in the three worlds; the teacher expands this to all planetary realms `40:55 – 41:03`.
+- **_Anavāptam_** — nothing Kṛṣṇa desires remains unattained `41:03 – 41:18`.
+- **_Avāptavyam_** — nothing remains that Kṛṣṇa needs to obtain `41:18 – 42:05`.
+- **_Varta eva ca karmaṇi_** — nevertheless, Kṛṣṇa remains engaged in work `42:05 – 42:13`.
 
-Spiritual life is shaped by moment-to-moment choices. The teacher cites Ajamila, Indra's neglect of Brihaspati, Romaharshana Suta's failure to honor Balarama, and Indradyumna Maharaja's neglect of Agastya Muni as examples where brief inattention carried grave consequences.
+**Kṛṣṇa's answer to the qualified renunciant** `42:13 – 43:20`
 
-<Callout type="idea" title="Takeaway">
-Responsible action must be attentive action. A leader's momentary negligence can become another person's lifelong precedent, and devotional steadiness is likewise protected one attentive choice at a time. [46:22 – 51:20]
-</Callout>
+- **Arjuna's obligations** — he remains a king and kṣatriya, obliged to protect dharma.
+- **The risk of copying** — if he abandons the battlefield, less-qualified people may copy the external renunciation without his qualification.
+- **Kṛṣṇa's example** — freedom from personal need does not cancel the responsibility to set a proper example.
+
+**The Supreme has nothing to achieve (from the purport)** `43:23 – 45:24`
+
+- **Controller** of all controllers.
+- **Supreme object of worship** among all worshipable beings.
+- **Protector and maintainer** of all.
+- **Unequalled** — no one is equal to or above Him.
+- **Self-sufficient energies** — His manifold energies act naturally, with no deficiency He must remedy through work.
+
+**Key terms explained by the teacher — BG 3.23**
+
+- **_Yadi_** — if `46:05 – 46:16`.
+- **_Na varteyam_** — if Kṛṣṇa did not remain engaged `46:16 – 46:22`.
+- **_Atandritaḥ_** — attentive, alert, free from laziness or drowsy negligence `46:22 – 46:40`.
+- **_Mama vartma anuvartante_** — people would follow Kṛṣṇa's path `46:40 – 46:55`.
+- **_Jātu_** — at any time; even momentarily, in the teacher's explanation `49:59 – 50:11`.
+
+- **Authority magnifies negligence** — the greater the authority, the more consequential even a moment of negligence becomes `46:05 – 47:11`.
+
+<Story title="Nārada visits Dvārakā" time="47:11">
+
+The teacher recalls Nārada Muni's visit to Kṛṣṇa's palaces in Dvārakā. In every setting Kṛṣṇa was seen carrying out appropriate household and royal responsibilities — attentive engagement, not indifference.
+
+</Story>
+
+<Analogy title="The drowsy driver" meaning="Half-awake inattention is more dangerous than acknowledged exhaustion; devotional practice needs alertness" time="47:59">
+
+A fully sleeping driver will stop; a fully alert driver can proceed. The dangerous state is _tandrā_ — neither fully asleep nor fully awake.
+
+</Analogy>
+
+- **Applied to devotion** — inattentive chanting, hearing, service, dealings with devotees, and reception of the spiritual master's instruction all become vulnerable to offense `47:59 – 49:55`.
+
+<Quote by="The teacher" time="49:19">
+
+Inattention is the mother of all offenses.
+
+</Quote>
+
+**Māyā asks for one moment at a time** `49:59 – 51:20`
+
+- **Moment-to-moment choices** — spiritual life is shaped by them.
+- **Brief inattention, grave results** — Ajāmila; Indra's neglect of Bṛhaspati; Romaharṣaṇa Sūta's failure to honour Balarāma; Indradyumna Mahārāja's neglect of Agastya Muni.
 
 ---
 
-### Bhagavad-gita 3.24 [51:23 – 01:02:10]
+## 6. BG 3.24 — Neglect breeds disorder: follow, don't imitate [51:23 – 01:02:10]
 
 <!-- verse:3.24 -->
 
-**Context.** Krishna states the social result of abandoning His exemplary duties: the worlds would fall into ruin, disorder would spread through the population, and the peace of living beings would be destroyed. [51:23 – 52:28]
+<InShort>
 
-**Key Terms Explained by the Teacher**
+If Kṛṣṇa abandoned His exemplary duties, the worlds would fall into ruin, disorder would spread, and the peace of living beings would be destroyed `51:23 – 52:28`. The teacher then distinguishes following the Lord from imitating extraordinary acts.
 
-- _Utsīdeyuḥ ime lokāḥ_: These worlds would be ruined or destroyed. [51:49 – 52:09]
-- _Na kuryāṁ karma_: If Krishna did not perform prescribed work. [52:09 – 52:17]
-- _Saṅkarasya kartā_: He would become the cause of social and generational disorder. [52:17 – 52:32]
-- _Upahanyām imāḥ prajāḥ_: The population would be harmed rather than protected. [51:33 – 52:32]
+</InShort>
 
-#### Krishna reverses Arjuna's social argument [52:32 – 53:49]
+<Takeaway>
 
-In Chapter 1, Arjuna argued that fighting would lead to _varṇa-saṅkara_. Krishna now explains that abandoning righteous duty and setting an example of unqualified renunciation would itself make others neglect their responsibilities, producing the disorder Arjuna fears.
+When leaders abandon duty, imitation magnifies the damage into social disorder. Follow Kṛṣṇa's teachings and authorized example, but never imitate extraordinary divine acts without the corresponding qualification and guidance `51:23 – 01:02:10`.
 
-#### Influence scales both service and damage [53:51 – 56:26]
+</Takeaway>
 
-- “The higher one is situated, the greater the damage or service one can do.” [53:51 – 54:04]
-- Conduct continually preaches, even without words:
-  - Arriving late teaches that the class is unimportant.
-  - Sleeping in class teaches that its message is irrelevant.
-  - Listening attentively teaches that the message matters.
-- Maharaja Parikshit's absorption while hearing from Sukadeva Goswami teaches through example: “Bhagavatam is my life.” [55:00 – 55:18]
-- Because the Lord is the father of all living beings, the misdirection of the population carries responsibility at the level of leadership. [56:10 – 56:26]
+**Key terms explained by the teacher**
 
-#### Follow the Lord; do not imitate the powerful [56:29 – 01:02:10]
+- **_Utsīdeyuḥ ime lokāḥ_** — these worlds would be ruined or destroyed `51:49 – 52:09`.
+- **_Na kuryāṁ karma_** — if Kṛṣṇa did not perform prescribed work `52:09 – 52:17`.
+- **_Saṅkarasya kartā_** — He would become the cause of social and generational disorder `52:17 – 52:32`.
+- **_Upahanyām imāḥ prajāḥ_** — the population would be harmed rather than protected `51:33 – 52:32`.
 
-The teacher distinguishes _anusaraṇa_ (following instruction and authorized example) from _anukaraṇa_ (imitating extraordinary acts):
+**Kṛṣṇa reverses Arjuna's social argument** `52:32 – 53:49`
 
-- Follow the Lord's instructions and conduct that is consistent with those instructions.
-- Do not imitate extraordinary acts merely because a powerful _īśvara_ performed them.
-- One cannot imitate Krishna lifting Govardhana Hill or Lord Shiva drinking poison.
-- The sun remains uncontaminated while purifying dirty places; an ordinary person does not possess that capacity.
-- Krishna's Dvaraka pastimes display His exemplary conduct as a king, while extraordinary intimate pastimes are not a license for imitation.
-- The lecture cites Srimad-Bhagavatam 10.33.30–31 in this connection. [57:33 – 01:02:10]
+- In Chapter 1 Arjuna argued that fighting would lead to _varṇa-saṅkara_. Kṛṣṇa now explains that abandoning righteous duty and setting an example of unqualified renunciation would itself make others neglect their responsibilities — producing the very disorder Arjuna fears.
 
-<Callout type="idea" title="Takeaway">
-When leaders abandon duty, imitation magnifies the damage into social disorder. Follow Krishna's teachings and authorized example, but never imitate extraordinary divine acts without the corresponding qualification and guidance. [51:23 – 01:02:10]
-</Callout>
+**Influence scales both service and damage** `53:51 – 56:26`
+
+<Quote by="The teacher" time="53:51">
+
+The higher one is situated, the greater the damage or service one can do.
+
+</Quote>
+
+<Analogy title="Silent preaching in class" meaning="Conduct preaches without words — it shows what one believes the class is worth" time="54:26">
+
+- **Arriving late** — teaches that the class is unimportant.
+- **Sleeping in class** — teaches that its message is irrelevant.
+- **Listening attentively** — teaches that the message matters.
+
+</Analogy>
+
+- **Parīkṣit's example** — Mahārāja Parīkṣit's absorption while hearing from Śukadeva Gosvāmī teaches by example: “Bhāgavatam is my life” `55:00 – 55:18`.
+- **Responsibility at the top** — because the Lord is the father of all living beings, the misdirection of the population carries responsibility at the level of leadership `56:10 – 56:26`.
+
+**Follow the Lord; do not imitate the powerful** `56:29 – 01:02:10`
+
+- **_Anusaraṇa_ vs _anukaraṇa_** — following instruction and authorized example, versus imitating extraordinary acts.
+- **Follow** — the Lord's instructions, and conduct consistent with those instructions.
+- **Do not imitate** — extraordinary acts merely because a powerful _īśvara_ performed them; one cannot imitate Kṛṣṇa lifting Govardhana Hill.
+
+<Analogy title="Lord Śiva drinking poison" meaning="Copying an extraordinary act does not give extraordinary power" time="59:25">
+
+One cannot imitate Lord Śiva drinking poison: extraordinary power cannot be copied merely by copying an extraordinary act.
+
+</Analogy>
+
+<Analogy title="The sun and dirty places" meaning="The powerful can purify without being contaminated; the ordinary person cannot" time="56:29">
+
+The sun remains uncontaminated while purifying dirty places; an ordinary person does not possess that capacity.
+
+</Analogy>
+
+- **Dvārakā vs intimate pastimes** — Kṛṣṇa's Dvārakā pastimes display His exemplary conduct as a king, while extraordinary intimate pastimes are not a license for imitation.
+- **Scriptural reference** — the lecture cites Śrīmad-Bhāgavatam 10.33.30–31 here `57:33 – 01:02:10`.
 
 ---
 
-### Bhagavad-gita 3.25 [01:02:12 – 01:05:57]
+## 7. BG 3.25 — Same work, different consciousness [01:02:12 – 01:05:57]
 
 <!-- verse:3.25 -->
 
-**Context.** Krishna returns from His own example to Arjuna's practical method. The ignorant work with attachment; the learned also remain active, but without attachment and with the intention of guiding people on the right path. [01:02:38 – 01:03:57]
+<InShort>
 
-**Key Terms Explained by the Teacher**
+Kṛṣṇa returns from His own example to Arjuna's method: the ignorant work with attachment; the learned also stay active, but without attachment and to guide people on the right path `01:02:38 – 01:03:57`.
 
-- _Saktāḥ_: Attached to work and its results. [01:02:56 – 01:03:21]
-- _Avidvāṁsaḥ_: Ignorant or not spiritually learned. [01:02:42 – 01:03:26]
-- _Vidvān_: A learned person. [01:03:29 – 01:03:55]
-- _Asaktaḥ_: Without attachment. [01:03:33 – 01:03:57]
-- _Cikīrṣuḥ loka-saṅgraham_: Desiring to act for the guidance and welfare of society. [01:03:57 – 01:04:01]
+</InShort>
 
-#### Same external action, different consciousness [01:03:41 – 01:04:39]
+<Takeaway>
 
-- An ordinary king may govern from attachment to power, wealth, or position.
-- Arjuna is instructed to perform the same royal and martial work without selfish attachment.
-- A fruitive ritualist may perform sacrifice to attain heaven or material benefit.
-- Bharata Maharaja may outwardly perform sacrifice while possessing entirely different consciousness.
+Karma-yoga does not necessarily change the visible task; it changes the consciousness and purpose behind it `01:03:41 – 01:05:57`.
 
-#### Consciousness gives action its potency [01:04:39 – 01:05:57]
+</Takeaway>
 
-Activity becomes more potent and manifests its effect more fully as consciousness develops. This applies to chanting, hearing, and service as well as ordinary duty. External work is visible; the consciousness behind it is not, but Krishna values that unseen intention. Therefore, the learned person does not merely copy the attached worker's motive; the learned person performs necessary work without attachment and for _loka-saṅgraha_.
+**Key terms explained by the teacher**
 
-<Callout type="idea" title="Takeaway">
-Karma-yoga does not necessarily change the visible task; it changes the consciousness and purpose behind it. The learned remain active like others, but work without selfish attachment to guide society and satisfy Krishna. [01:03:41 – 01:05:57]
-</Callout>
+- **_Saktāḥ_** — attached to work and its results `01:02:56 – 01:03:21`.
+- **_Avidvāṁsaḥ_** — ignorant, not spiritually learned `01:02:42 – 01:03:26`.
+- **_Vidvān_** — a learned person `01:03:29 – 01:03:55`.
+- **_Asaktaḥ_** — without attachment `01:03:33 – 01:03:57`.
+- **_Cikīrṣuḥ loka-saṅgraham_** — desiring to act for the guidance and welfare of society `01:03:57 – 01:04:01`.
 
----
+<Analogy title="Same work, different consciousness" meaning="The attached worker and the karma-yogī may look alike while acting for opposite purposes" time="01:03:41">
 
-## Cross-Shloka Conceptual Progression (BG 3.20 – 3.25)
+- **Two kings** — an ordinary king may govern from attachment to power, wealth or position; Arjuna is told to do the same royal and martial work without selfish attachment.
+- **Two sacrificers** — a fruitive ritualist may perform sacrifice for heaven or material benefit; Bharata Mahārāja may outwardly perform sacrifice with entirely different consciousness.
 
-```
-BG 3.20: Janaka and other realized kings attained perfection through prescribed duty and continued acting for the welfare and guidance of society.
-   │
-   ▼
-BG 3.21: Because people follow the conduct and standards of influential persons, leadership must teach through exemplary behavior.
-   │
-   ▼
-BG 3.22: Krishna has no prescribed obligation, unmet desire, or need, yet He remains engaged in duty to establish the proper standard.
-   │
-   ▼
-BG 3.23: If Krishna failed to perform duty attentively even once, people would follow His path of neglect.
-   │
-   ▼
-BG 3.24: Neglected duty at the highest level would spread social disorder, harm the population, and ruin the peace of the worlds.
-   │
-   ▼
-BG 3.25: The learned therefore perform necessary work like the attached, but without attachment and for loka-sangraha.
-```
+</Analogy>
 
-### Comparative Summary Table
+**Consciousness gives action its potency** `01:04:39 – 01:05:57`
 
-| Verse    | Primary Theme                       | Core Sanskrit Terms Explained                           | Central Mechanism / Principle                                                              | Practical Imperative                                                                   |
-| :------- | :---------------------------------- | :------------------------------------------------------ | :----------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- |
-| **3.20** | Perfection through duty             | _Saṁsiddhim_, _Janakādayaḥ_, _loka-saṅgraham_ [07:56]   | Realized kings attained perfection while continuing responsible work for society.          | Build spiritual connection and perform prescribed duty without selfish attachment.     |
-| **3.21** | Leadership by example               | _Ācarati_, _śreṣṭhaḥ_, _pramāṇam_, _anuvartate_ [17:54] | People reproduce the conduct and standards of those they admire.                           | Unite disposition with position and practice what you teach.                           |
-| **3.22** | Krishna has nothing to gain         | _Kartavyam_, _anavāptam_, _avāptavyam_ [40:24]          | Freedom from personal need does not remove responsibility to guide others.                 | Continue exemplary duty even when no personal result is required.                      |
-| **3.23** | Attentive engagement                | _Jātu_, _atandritaḥ_, _mama vartma_ [46:05]             | Negligence by the highest authority would be imitated by everyone.                         | Perform duty and devotional practice with sustained attention.                         |
-| **3.24** | Social consequences of neglect      | _Utsīdeyuḥ_, _saṅkara_, _upahanyām prajāḥ_ [51:49]      | A leader's abandonment of duty can multiply into widespread disorder and harm.             | Follow divine instruction and authorized example without imitating extraordinary acts. |
-| **3.25** | Consciousness differentiates action | _Saktāḥ_, _avidvāṁsaḥ_, _vidvān_, _asaktaḥ_ [01:02:42]  | Attached and learned persons may do the same visible work for entirely different purposes. | Work without attachment for Krishna's satisfaction and _loka-saṅgraha_.                |
+- **More potent as consciousness grows** — activity becomes more potent and manifests its effect more fully as consciousness develops; this applies to chanting, hearing and service as well as ordinary duty.
+- **Kṛṣṇa sees the unseen** — external work is visible, the consciousness behind it is not, but Kṛṣṇa values that unseen intention.
+- **The learned person's way** — not copying the attached worker's motive, but doing necessary work without attachment and for _loka-saṅgraha_, to guide society and satisfy Kṛṣṇa.
 
 ---
 
-## Audience Q&A & Clarifications
+## 8. Questions: pastimes, work, following and chanting [01:06:16 – 01:23:36]
 
-### 1. Why does Krishna perform bewildering or apparently transgressive pastimes? [01:06:16 – 01:09:47]
+<InShort>
 
-- **Question:** If conditioned souls may misunderstand Krishna's extraordinary acts, why does He perform them?
-- **Teacher's clarification:** Extraordinary acts establish the distinction between the Supreme Lord and an ordinary living being. Krishna also descends to exchange loving pastimes with His devotees, not merely to deliver a lecture. Envious persons will find fault even in apparently conventional conduct, as criticism of Lord Rama also demonstrates. Loving disposition tends not to dwell on faults, whereas envy invents faults even in the faultless.
+Six questions — why Kṛṣṇa performs bewildering pastimes, whether young women should take jobs, when to follow conduct versus instruction, extra rounds while working, what “disposition” means, and why a realized person should model material duty.
 
-### 2. Should a young woman work outside the home to retain social influence? [01:10:27 – 01:15:11]
+</InShort>
 
-- **Question:** Since modern society often gives more weight to earners, should young women pursue employment while balancing bhakti?
-- **Teacher's clarification:** Society contains many mistaken perceptions, and no single choice can correct them all. Employment is not spiritually faulty; an educated woman may benefit from gaining work experience, especially given uncertain family circumstances. Later, according to her family situation and meaningful devotional engagement, she may continue or leave employment. Not being able to work is also not a fault. The governing principle is to perform one's present roles well: devotional practice should not become an excuse to neglect reasonable family responsibilities, because imbalance weakens the example one hopes to set.
+<Takeaway>
 
-### 3. When should we follow conduct, and when should we only follow instruction? [01:15:24 – 01:19:36]
+The Lord's instructions are the standard: follow conduct consistent with them, seek guru and sādhu guidance where the line is unclear, and perform your present roles well so your example stays strong.
 
-- **Question:** How can one distinguish proper following from blind imitation of Krishna or empowered controllers?
-- **Teacher's clarification:** The Lord's instructions are authoritative. His conduct may be followed when it is consistent with those teachings, such as honesty, friendship, compassion, and responsible kingship. Extraordinary acts beyond scriptural instruction are not to be imitated. Guru and sadhu guidance are necessary when the distinction is unclear; independent interpretation easily produces mistakes.
+</Takeaway>
 
-### 4. Do extra rounds counted informally while working constitute an offense? [01:19:40 – 01:20:17]
+<QA q="If conditioned souls may misunderstand Kṛṣṇa's extraordinary acts, why does He perform them?" time="01:06:16">
 
-- **Question:** After completing regular rounds attentively, may one chant extra mantras on a counter while working and occasionally speaking?
-- **Teacher's clarification:** The teacher says this is not an offense once the regular sixteen rounds are complete; extra chanting may continue in this way.
+- **To show who He is** — extraordinary acts establish the distinction between the Supreme Lord and an ordinary living being.
+- **For love** — Kṛṣṇa descends to exchange loving pastimes with His devotees, not merely to deliver a lecture.
+- **Envy finds fault anyway** — envious persons find fault even in apparently conventional conduct, as criticism of Lord Rāma shows.
+- **Love vs envy** — loving disposition tends not to dwell on faults, whereas envy invents faults even in the faultless.
 
-### 5. What does “disposition” mean in the leadership framework? [01:20:31 – 01:20:45]
+</QA>
 
-- **Clarification:** Position means the external post; disposition means a person's conduct and character.
+<QA q="Since society gives more weight to earners, should young women pursue employment while balancing bhakti?" time="01:10:27">
 
-### 6. Must a self-realized person model material duty rather than spiritual duty? [01:20:50 – 01:23:36]
+- **No single fix** — society has many mistaken perceptions, and no single choice can correct them all.
+- **Work is not faulty** — an educated woman may benefit from gaining work experience, especially given uncertain family circumstances.
+- **Later, by circumstance** — according to her family situation and meaningful devotional engagement, she may continue or leave employment; not being able to work is also not a fault.
+- **The governing principle** — perform one's present roles well; devotional practice should not become an excuse to neglect reasonable family responsibilities, because imbalance weakens the example one hopes to set.
 
-- **Question:** Why should a self-realized person model material duties instead of setting an example only through spiritual duties?
-- **Teacher's clarification:** A realized devotee may set an example through spiritual duty and may leave social or _varṇāśrama_ obligations for bhakti without fault. The present passage argues from the level of _jñāna-yoga_ and _niṣkāma karma-yoga_: Krishna wants Arjuna to fight, so He explains that even one qualified for _jñāna-yoga_ should continue unattached duty rather than inspire unqualified imitation. This does not negate the later teaching about full devotional surrender.
+</QA>
+
+<QA q="How can one distinguish proper following from blind imitation of Kṛṣṇa or empowered controllers?" time="01:15:24">
+
+- **Instructions are authoritative** — the Lord's instructions are the standard.
+- **Follow consistent conduct** — His conduct may be followed when consistent with those teachings: honesty, friendship, compassion, responsible kingship.
+- **Do not imitate the extraordinary** — acts beyond scriptural instruction are not to be imitated.
+- **Seek guidance** — guru and sādhu guidance are needed where the distinction is unclear; independent interpretation easily produces mistakes.
+
+</QA>
+
+<QA q="After attentive regular rounds, may one chant extra mantras on a counter while working and occasionally speaking?" time="01:19:40">
+
+The teacher says this is not an offense once the regular sixteen rounds are complete; extra chanting may continue in this way.
+
+</QA>
+
+<QA q="What does disposition mean in the leadership framework?" time="01:20:31">
+
+Position means the external post; disposition means a person's conduct and character.
+
+</QA>
+
+<QA q="Why should a self-realized person model material duties instead of setting an example only through spiritual duties?" time="01:20:50">
+
+- **Spiritual example is valid** — a realized devotee may set an example through spiritual duty and may leave social or _varṇāśrama_ obligations for bhakti without fault.
+- **The level of this passage** — it argues from the level of _jñāna-yoga_ and _niṣkāma karma-yoga_: Kṛṣṇa wants Arjuna to fight, so He explains that even one qualified for _jñāna-yoga_ should continue unattached duty rather than inspire unqualified imitation.
+- **Not a contradiction** — this does not negate the later teaching about full devotional surrender.
+
+</QA>
 
 ---
 
-## Last-Page Revision Sheet
+## Revision
 
-### High-Yield Facts & Terminological Anchors
+### Test yourself
 
-- **BG 3.20:** Janaka and other _rāja-ṛṣis_ attained _saṁsiddhi_ through prescribed work; they acted for _loka-saṅgraha_.
-- **BG 3.21:** Society follows the behavior of the _śreṣṭha_; practical conduct establishes _pramāṇa_ more deeply than speech alone.
-- **Leadership matrix:** no position/no disposition; position without disposition; disposition without position; position with disposition.
-- **BG 3.22:** Krishna has no prescribed duty, desire, deficiency, or unachieved goal, yet He remains active.
-- **BG 3.23:** _Atandritaḥ_ emphasizes careful, alert performance. People follow the path demonstrated by authority.
-- **BG 3.24:** Abandonment of duty by leaders can produce _saṅkara_, social disorder, and harm to the population.
-- **Following vs. imitation:** Follow divine instruction and conduct consistent with it; do not imitate extraordinary acts of powerful _īśvaras_.
-- **BG 3.25:** _Avidvāṁsaḥ_ act with attachment; the _vidvān_ may perform the same external duty _asaktaḥ_, for _loka-saṅgraha_.
-- **Central distinction:** External activity can be identical while inner motive and consciousness are entirely different.
-- **Foundational service question:** Radhanath Maharaja's answer, as related by the teacher — “How can I best serve in every situation?” [29:57 – 30:08]
+<Recall q="What did Janaka and the other rāja-ṛṣis attain in BG 3.20, and how?">
 
-### Core Analogies & Metaphors
+_Saṁsiddhi_ (complete perfection), through prescribed work — and they acted for _loka-saṅgraha_.
 
-- **Jaggery and the Saint [25:01 – 26:24]:** Instruction gains force when the teacher first practices it.
-- **Position and Disposition Matrix [21:46 – 24:58]:** Influence is healthiest when authority and character are united; authority without character is most dangerous.
-- **The Drowsy Driver [47:59 – 48:51]:** Half-awake inattention can be more dangerous than acknowledged exhaustion; devotional practice likewise requires alertness.
-- **Silent Preaching in Class [54:26 – 55:18]:** Lateness, sleeping, or attentiveness each communicates what one believes the class is worth.
-- **Lord Shiva Drinking Poison [59:25 – 01:00:05]:** Extraordinary power cannot be copied merely by copying an extraordinary act.
-- **Same Work, Different Consciousness [01:03:41 – 01:05:57]:** The attached worker and karma-yogi may look alike externally while acting for opposite purposes.
+</Recall>
+
+<Recall q="What does society follow, according to BG 3.21?">
+
+The behaviour of the _śreṣṭha_ (leading person); practical conduct establishes _pramāṇa_ (the standard) more deeply than speech alone.
+
+</Recall>
+
+<Recall q="Name the four combinations of the leadership matrix, and which is most dangerous.">
+
+No position/no disposition; position without disposition (most dangerous); disposition without position; position with disposition (greatest positive effect).
+
+</Recall>
+
+<Recall q="What is the foundational service question, as related by the teacher?">
+
+Radhanath Maharaja's answer: “How can I best serve in every situation?”
+
+</Recall>
+
+<Recall q="What does BG 3.22 say Kṛṣṇa lacks, and what does He still do?">
+
+He has no prescribed duty, desire, deficiency or unachieved goal — yet He remains active.
+
+</Recall>
+
+<Recall q="What does atandritaḥ in BG 3.23 emphasize?">
+
+Careful, alert performance free from drowsy negligence; people follow the path demonstrated by authority.
+
+</Recall>
+
+<Recall q="What does BG 3.24 say results when leaders abandon duty?">
+
+_Saṅkara_, social disorder and harm to the population.
+
+</Recall>
+
+<Recall q="What is the difference between anusaraṇa and anukaraṇa?">
+
+Follow divine instruction and conduct consistent with it (_anusaraṇa_); do not imitate the extraordinary acts of powerful _īśvaras_ (_anukaraṇa_).
+
+</Recall>
+
+<Recall q="How do the avidvāṁsaḥ and the vidvān differ in BG 3.25?">
+
+The _avidvāṁsaḥ_ act with attachment; the _vidvān_ may perform the same external duty _asaktaḥ_, for _loka-saṅgraha_ — external activity can be identical while inner motive and consciousness are entirely different.
+
+</Recall>
+
+### Verse by verse
+
+| Verse | Primary theme | Terms explained | Principle | Practical imperative |
+| :-- | :-- | :-- | :-- | :-- |
+| **3.20** | Perfection through duty | _Saṁsiddhim_, _Janakādayaḥ_, _loka-saṅgraham_ `07:56` | Realized kings attained perfection while continuing responsible work for society | Build spiritual connection and do prescribed duty without selfish attachment |
+| **3.21** | Leadership by example | _Ācarati_, _śreṣṭhaḥ_, _pramāṇam_, _anuvartate_ `17:54` | People reproduce the conduct and standards of those they admire | Unite disposition with position and practise what you teach |
+| **3.22** | Kṛṣṇa has nothing to gain | _Kartavyam_, _anavāptam_, _avāptavyam_ `40:24` | Freedom from personal need does not remove responsibility to guide others | Continue exemplary duty even when no personal result is required |
+| **3.23** | Attentive engagement | _Jātu_, _atandritaḥ_, _mama vartma_ `46:05` | Negligence by the highest authority would be imitated by everyone | Perform duty and devotional practice with sustained attention |
+| **3.24** | Social consequences of neglect | _Utsīdeyuḥ_, _saṅkara_, _upahanyām prajāḥ_ `51:49` | A leader's abandonment of duty can multiply into widespread disorder and harm | Follow divine instruction and authorized example without imitating extraordinary acts |
+| **3.25** | Consciousness differentiates action | _Saktāḥ_, _avidvāṁsaḥ_, _vidvān_, _asaktaḥ_ `01:02:42` | Attached and learned persons may do the same visible work for entirely different purposes | Work without attachment for Kṛṣṇa's satisfaction and _loka-saṅgraha_ |
+
+### Analogy cards
+
+<!-- analogy-deck -->
 
 ---
 
 ## Transcript Verification Flags
 
 - `3.20`: Verse recitation is caption-corrupted; exact Sanskrit is not taken from the transcript. The teacher's labels for types of temporary renunciation around `09:51`–`10:01` are uncertain.
-- `3.21`: Verse recitation and several English quotations are caption-corrupted. [17:49 – 27:04]
-- `3.22`: Verse recitation and the purport's Upanishadic Sanskrit citations are caption-corrupted; exact Sanskrit is omitted. [40:15 – 45:00]
-- `3.23`: Verse recitation is caption-corrupted. The transcript alternates among _tandrā_, attention, and inattention; the explanatory distinction is retained without treating the captions as exact Sanskrit. [46:05 – 50:15]
-- `3.24`: Verse recitation and Srimad-Bhagavatam 10.33.30–31 recitation are caption-corrupted; exact quoted Sanskrit is omitted. [51:49 – 01:00:05]
-- `3.25`: Verse recitation is caption-corrupted; exact Sanskrit is not taken from the transcript. [01:02:30 – 01:03:38]
+- `3.21`: Verse recitation and several English quotations are caption-corrupted. `17:49 – 27:04`
+- `3.22`: Verse recitation and the purport's Upanishadic Sanskrit citations are caption-corrupted; exact Sanskrit is omitted. `40:15 – 45:00`
+- `3.23`: Verse recitation is caption-corrupted. The transcript alternates among _tandrā_, attention, and inattention; the explanatory distinction is retained without treating the captions as exact Sanskrit. `46:05 – 50:15`
+- `3.24`: Verse recitation and Srimad-Bhagavatam 10.33.30–31 recitation are caption-corrupted; exact quoted Sanskrit is omitted. `51:49 – 01:00:05`
+- `3.25`: Verse recitation is caption-corrupted; exact Sanskrit is not taken from the transcript. `01:02:30 – 01:03:38`
 - Opening prayers, Sanskrit recitations, proper names, scripture episode details, and verse numbers contain auto-caption noise. Consult the audio before quoting their exact wording.
+- Layered restructuring: the legacy BG 3.21 range `17:32 – 39:26` is split into the verse section `17:32 – 26:24` and the discussion section `26:35 – 39:26`, matching the legacy sub-topic ranges; the legacy BG 3.21 takeaway (range `21:46 – 39:26`) is kept on the second section. The "sun" card time `56:29` and the "three roles" card time `26:35` reuse the start of the enclosing legacy sub-topic, since the legacy note gives no finer timestamp.

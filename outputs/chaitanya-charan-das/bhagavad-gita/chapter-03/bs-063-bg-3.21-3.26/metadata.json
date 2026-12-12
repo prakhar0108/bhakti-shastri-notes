@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-063-bg-3.21-3.26-notes-source.md",
   "notes_path": "notes/bs-063-bg-3.21-3.26-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 3.21 – 3.26 · Why Must Leaders Set the Example?",
+  "gist": "People follow leaders, so be a model, not a critic; Kṛṣṇa, with no duty, still acts to set the standard, His pastimes are to be admired, never imitated, and the wise act like the attached without disturbing others' minds."
 }

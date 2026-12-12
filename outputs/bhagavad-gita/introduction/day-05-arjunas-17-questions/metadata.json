@@ -13,5 +13,9 @@
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. This class covers no numbered Bhagavad-gita verse of its own; scriptural references mentioned in passing are cited by number only, never reproduced from memory.",
   "title_hi": "दिन 5 | अर्जुन के 17 प्रश्नों के माध्यम से भगवद्गीता का प्रवाह | भक्ति शास्त्र कोर्स",
   "notes_path_hi": "notes/day-05-arjunas-17-questions-notes.hi.md",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "Arjuna's 17 Questions · How Each Chapter Answers One",
+  "short_title_hi": "अर्जुन के 17 प्रश्न · हर अध्याय एक प्रश्न का उत्तर",
+  "gist": "From 2.7's question about duty to 18.1, Arjuna's questions produce the Gita's chapters; his confusion is hearing inner peace as outer withdrawal, so the Lord re-answers the same question at increasing depth.",
+  "gist_hi": "2.7 के धर्म-संबंधी प्रश्न से 18.1 तक, अर्जुन के प्रश्नों से गीता के अध्याय निकलते हैं; उनका भ्रम भीतर की शांति को बाहरी त्याग समझना है, इसलिए भगवान उसी प्रश्न का उत्तर बढ़ती गहराई में बार-बार देते हैं।"
 }

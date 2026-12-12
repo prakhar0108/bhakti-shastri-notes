@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-34-bg-3.26-3.30-notes.hi.md",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 3.26 – 3.30 · If Nature Acts, Who Is Responsible?",
+  "short_title_hi": "BG 3.26 – 3.30 · प्रकृति करती है तो उत्तरदायी कौन?",
+  "gist": "Guide attached people by example instead of pushing premature renunciation; the soul desires, nature facilitates and the Lord sanctions, so give up both pride and excuses; protect gradual progress with positive replacements; and offer all work to Kṛṣṇa, to whom you belong.",
+  "gist_hi": "आसक्त लोगों को असमय वैराग्य में धकेलने के बजाय अपने उदाहरण से मार्ग दिखाइए; जीव इच्छा करता है, प्रकृति सुविधा जुटाती है और भगवान स्वीकृति देते हैं, इसलिए अहंकार और बहाने दोनों छोड़िए; सकारात्मक विकल्पों से क्रमिक प्रगति की रक्षा कीजिए; और सारे कर्म उसी कृष्ण को अर्पित कीजिए जिसके आप हैं।"
 }

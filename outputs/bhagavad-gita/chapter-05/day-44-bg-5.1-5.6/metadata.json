@@ -16,5 +16,9 @@
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
-  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes."
+  "caption_availability_note": "Only the original hi-orig caption track is stored in work/; it is the authoritative source for both notes.",
+  "short_title": "BG 5.1 – 5.6 · Renunciation or Work in Devotion?",
+  "short_title_hi": "BG 5.1 – 5.6 · संन्यास या भक्तिपूर्ण कर्म?",
+  "gist": "Arjuna asks again whether to renounce work or act; Krishna answers that both lead to liberation, but work in devotion is easier and safer, since renunciation without connection to the Lord brings distress.",
+  "gist_hi": "अर्जुन फिर पूछते हैं कि कर्म का त्याग करें या कर्म करें; भगवान उत्तर देते हैं कि दोनों मुक्ति देते हैं, पर भक्तिपूर्ण कर्म आसान और सुरक्षित है, क्योंकि भगवान से जुड़ाव के बिना संन्यास दुःख देता है।"
 }

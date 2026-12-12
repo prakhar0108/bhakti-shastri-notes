@@ -13,5 +13,9 @@
   "title_hi": "दिन 11 | BG 1.31 - 1.46 | कुरुक्षेत्र के युद्धक्षेत्र में सेनाओं का अवलोकन | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Verse blocks carry the public-domain Sanskrit and transliteration verified against vedabase.io and link there for the word-for-word meanings and translation; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 1.31 – 1.46 · Why Does Arjuna Set Down His Bow?",
+  "short_title_hi": "BG 1.31 – 1.46 · अर्जुन धनुष क्यों रख देते हैं?",
+  "gist": "Arjuna's remaining reasons — lost enjoyment, fear of sin and the collapse of family tradition — rest on perception clouded by attachment; the chapter ends with the most determined warrior of the age seated and unarmed, taking shelter and guidance.",
+  "gist_hi": "अर्जुन के शेष कारण — भोग की हानि, पाप का भय और कुल-परंपरा का पतन — आसक्ति से धुँधली दृष्टि पर टिके हैं; अध्याय उस युग के सबसे दृढ़ योद्धा के निःशस्त्र बैठने और शरण तथा मार्गदर्शन लेने के साथ समाप्त होता है।"
 }

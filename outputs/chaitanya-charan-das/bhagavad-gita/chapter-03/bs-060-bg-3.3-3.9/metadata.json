@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-060-bg-3.3-3.9-notes-source.md",
   "notes_path": "notes/bs-060-bg-3.3-3.9-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 3.3 – 3.9 · Renounce Work or Redirect It?",
+  "gist": "Philosophy and practice together make spirituality a science; outer renunciation without inner purification breeds pretence, activity must be redirected rather than stopped, and a sincere worker who offers work to Viṣṇu as sacrifice is freed from bondage."
 }

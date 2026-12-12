@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-082-bg-6.14-6.18-notes-source.md",
   "notes_path": "notes/bs-082-bg-6.14-6.18-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 6.14 – 6.18 · What is the real fruit of yoga?",
+  "gist": "The yamas and niyamas each bear a fruit, culminating in surrender to the Lord; yoga's goal is not health, feats or a void but Kṛṣṇa's abode, and regulated eating, recreation, work and sleep let a devotee live with purpose and urgency."
 }

@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-052-bg-2.22-2.28-notes-source.md",
   "notes_path": "notes/bs-052-bg-2.22-2.28-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.22 – 2.28 · Why Is the Body Like a Dress?",
+  "gist": "The soul changes bodies like dresses chosen by desire, and nothing that destroys the body can touch it; the material conception of life is the real problem, and since death is certain for all who are born, one should do one’s duty."
 }

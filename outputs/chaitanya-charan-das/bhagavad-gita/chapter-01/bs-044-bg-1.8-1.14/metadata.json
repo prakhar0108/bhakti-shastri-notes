@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-044-bg-1.8-1.14-notes-source.md",
   "notes_path": "notes/bs-044-bg-1.8-1.14-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 1.8 – 1.14 · Why can no one succeed against the Lord's plan?",
+  "gist": "Karṇa, virtuous but ruined by bad association, Bhīṣma bound by his vow, and Duryodhana's eloquent but impure politics all stand against the Lord's plan — and Kṛṣṇa, left out of Duryodhana's calculations, makes the grandest entry."
 }

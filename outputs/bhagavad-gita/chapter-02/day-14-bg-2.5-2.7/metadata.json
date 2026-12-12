@@ -13,5 +13,9 @@
   "title_hi": "दिन 14 | BG 2.5 - 2.7 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.5 – 2.7 · From Indecision to ‘I Am Your Disciple’",
+  "short_title_hi": "BG 2.5 – 2.7 · अनिर्णय से ‘मैं आपका शिष्य हूँ’ तक",
+  "gist": "Arjuna argues that begging is better than killing his teachers, admits he cannot tell which outcome is better, and at the turning point stops advising the Lord and surrenders as His disciple.",
+  "gist_hi": "अर्जुन तर्क देते हैं कि गुरुओं को मारने से भिक्षा बेहतर है, स्वीकार करते हैं कि वे नहीं जानते कौन-सा परिणाम बेहतर है, और मोड़ बिंदु पर भगवान को सलाह देना बंद करके शिष्य के रूप में शरणागत होते हैं।"
 }

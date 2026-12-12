@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-118-bg-13.1-13.3-notes-source.md",
   "notes_path": "notes/bs-118-bg-13.1-13.3-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 13.1 – 13.3 · Who knows the field of the body?",
+  "gist": "Chapter 13 opens the jñāna section with Arjuna's six terms; analysing matter frees us from its spell, the body is our field and the soul its knower, Kṛṣṇa is also the knower of all fields, and consciousness rises through five koṣas."
 }

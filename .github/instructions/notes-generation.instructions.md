@@ -116,6 +116,141 @@ Notes on this template:
   long bullet (e.g. prefer `#### Four levels of practitioners` + a bullet list over a single
   paragraph starting "Level 1 — ... Level 2 — ...").
 
+## Layered lecture template (current standard)
+
+The "Day 31" template above is **legacy**. New notes, and every note being restructured, use the
+layered template: a bird's-eye "At a Glance" box, numbered time-ranged sections that fold by
+reading mode (Quick / Study / Full), content cards, and a revision block. The reference
+implementation is `outputs/bhagavad-gita/chapter-03/day-29-bg-3.1-3.4/notes/` (English and
+Hindi); compare with `git show HEAD:<path>` (until the conversion is committed) to see the legacy version it was restructured from.
+`sync-notes.mjs` switches a note to the layered page whenever it contains
+`<!-- lecture-timeline -->`, so notes can be converted one lecture at a time.
+
+````
+# Day N | BG X.X – X.X | Karma-yoga | Bhakti Shastri Course
+
+> **Source note:** <unchanged disclaimer>
+
+## At a Glance                      (Hindi: ## एक नज़र में)
+
+**Five things to remember from this class**
+
+1. **Bold one-line teaching.** One or two sentences `mm:ss – mm:ss`.
+   (4–6 items; each is a takeaway of the whole class, not a section title)
+
+<!-- lecture-timeline -->
+
+**One-Line Argument Map:** step one (3.1) -> step two (3.2) -> … -> conclusion
+
+---
+
+## 1. Short descriptive title [mm:ss – mm:ss]
+
+<!-- verse:X.Y -->                  (verse sections only: marker directly under the heading)
+
+<InShort>
+
+One or two sentences: what this section says.
+
+</InShort>
+
+<Takeaway>
+
+The single thing to remember from this section (one per section).
+
+</Takeaway>
+
+**Key terms explained by the teacher** `mm:ss – mm:ss`
+
+- **_Term_** — meaning `mm:ss`.
+
+- **Bold keyword** — point `mm:ss`.
+
+<Analogy title="Short title" meaning="What it teaches, one line" time="mm:ss">
+
+Body.
+
+</Analogy>
+
+<Story title="…" time="mm:ss">…</Story>   <Practice title="…" time="mm:ss">…</Practice>
+<Quote by="Who / where" time="mm:ss">…</Quote>
+<Deep label="What is inside">…</Deep>     (supporting detail, shown only in Full mode)
+
+---
+
+## N. Questions and practical advice [mm:ss – mm:ss]   (Q&A is a numbered section too)
+
+<InShort>…</InShort>  <Takeaway>…</Takeaway>
+
+<QA q="The question?" time="mm:ss">
+
+Answer (prose or bullets).
+
+</QA>
+
+---
+
+## Revision                         (Hindi: ## पुनरावृत्ति)
+
+### Test yourself                   (Hindi: ### स्वयं को जाँचें)
+
+<Recall q="Question?">
+
+Answer.
+
+</Recall>
+
+### Verse by verse                  (Hindi: ### श्लोक-दर-श्लोक; verse lectures only)
+
+| Verse | Primary theme | Terms explained | Principle | Practical imperative |
+
+### Analogy cards                   (Hindi: ### दृष्टांत कार्ड)
+
+<!-- analogy-deck -->
+
+---
+
+## Transcript Verification Flags
+````
+
+Rules for the layered template:
+
+- **Restructure, never re-source.** When converting an existing note, every teaching, example,
+  term, quote and Q&A point must survive — moved into a section, a card, a `<Deep>` block or the
+  revision block — and nothing may be added that the existing note does not say. The ASCII
+  "Cross-Shloka Conceptual Progression" and the "High-Yield Facts" list are dropped because the
+  argument steps, timeline and `<Recall>` cards replace them; turn each high-yield fact into a
+  `<Recall>` card.
+- **Sections** are numbered from 1 with a `[mm:ss – mm:ss]` range, in time order (start times
+  never decrease); they become the timeline. The recap, each verse (or verse group), any long
+  discussion, and the Q&A are each one section. Sections usually number 5–9.
+- **Every section** has exactly one `<InShort>` then one `<Takeaway>`, before anything else
+  (only the verse marker may precede them). Everything after `</Takeaway>` folds in Quick mode.
+- **Timestamps** are inline code: `` `mm:ss` `` or `` `mm:ss – mm:ss` `` (en dash) — they become
+  clickable video links. Use only timestamps already in the note; do not invent finer ones.
+  Card `time="mm:ss"` props must also come from the note.
+- **Lists over paragraphs.** Bullets start with a bold keyword (`- **Keyword** — point`). Prefer
+  `**Bold label**` lines to `####` headings inside sections.
+- **Cards.** Each analogy/example the teacher uses is an `<Analogy>` with a `meaning` (it feeds
+  the revision deck); narratives are `<Story>`; concrete advice is `<Practice>`; memorable lines
+  are `<Quote>`. Long secondary detail goes in `<Deep label="…">`.
+- **MDX safety.** Component tags sit alone on their own line at column 0, with a blank line after
+  the opening tag and before the closing tag. Attribute values use double quotes and must not
+  contain `"` — use ‘’ or rephrase. No `<Callout>` in layered notes.
+- **Sanskrit** in italics (`_jñāna-yoga_`, `_ज्ञान-योग_`), never inline code; English notes use IAST
+  with diacritics.
+- **Hindi parity.** The Hindi note mirrors the English one: same numbered sections with
+  byte-identical headings' time ranges, same verse markers, same cards in the same order, with
+  Hindi titles, labels and `<Deep>`/`<Recall>`/`<QA>` text. Its content comes from the existing
+  Hindi note (which may carry details the English one lacks — keep them). Marker strings stay
+  English: `> **Source note:**`, `**One-Line Argument Map:**`, `<!-- lecture-timeline -->`,
+  `<!-- analogy-deck -->`, `## Transcript Verification Flags`.
+- **`metadata.json`** gains `short_title` / `short_title_hi` (`BG X.X – X.Y · Hook question or
+  theme`, used as the page title) and `gist` / `gist_hi` (one sentence, used as the page
+  description). Leave all other fields untouched.
+- **Check** every converted lecture with
+  `uv run python scripts/check_layered_note.py outputs/<…>/<lecture-dir>` until it reports `ok`.
+
 ## Verse sourcing protocol (strict)
 
 - Every shloka reference **must be fetched and verified directly from**

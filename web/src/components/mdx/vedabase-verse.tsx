@@ -7,12 +7,19 @@ interface VedabaseVerseProps {
 
 /**
  * A verse shown only as its live vedabase.io page — no Sanskrit, synonyms or
- * translation are stored in the note. The iframe is `loading="lazy"`, so verses
- * further down a long note are not fetched until scrolled near.
+ * translation are stored in the note. It starts as a compact card; the iframe is
+ * `loading="lazy"`, so vedabase.io is not fetched until the card is opened.
  */
 export function VedabaseVerse({ label, href }: VedabaseVerseProps) {
   return (
-    <figure className="vedabase-verse">
+    <details className="vedabase-verse not-prose">
+      <summary>
+        <span className="vedabase-verse-icon" aria-hidden>
+          📜
+        </span>
+        <span className="vedabase-verse-label">{label}</span>
+        <span className="vedabase-verse-hint">Show verse</span>
+      </summary>
       <iframe
         src={href}
         title={`${label} on vedabase.io`}
@@ -20,11 +27,9 @@ export function VedabaseVerse({ label, href }: VedabaseVerseProps) {
         referrerPolicy="no-referrer-when-downgrade"
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
       />
-      <figcaption>
-        <a href={href} target="_blank" rel="noreferrer">
-          {label} on vedabase.io ↗
-        </a>
-      </figcaption>
-    </figure>
+      <a className="vedabase-verse-source" href={href} target="_blank" rel="noreferrer">
+        Open on vedabase.io ↗
+      </a>
+    </details>
   );
 }

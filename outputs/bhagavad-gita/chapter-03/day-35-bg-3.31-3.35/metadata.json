@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-35-bg-3.31-3.35-notes.hi.md",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 3.31 – 3.35 · Why Not Just Suppress the Senses?",
+  "short_title_hi": "BG 3.31 – 3.35 · इंद्रियों को दबा ही क्यों न दें?",
+  "gist": "Faith without envy frees one from the bondage of work even before full compliance; since repression cannot override acquired nature, Kṛṣṇa asks us to regulate attraction and aversion and to do our own duty rather than another's.",
+  "gist_hi": "बिना ईर्ष्या की श्रद्धा पूर्ण पालन से पहले ही कर्म-बंधन से मुक्त करती है; चूँकि निग्रह अर्जित प्रकृति को नहीं दबा सकता, भगवान राग और द्वेष को व्यवस्थित करने और दूसरे के धर्म के बजाय अपना धर्म करने को कहते हैं।"
 }

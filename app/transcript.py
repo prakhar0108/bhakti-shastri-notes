@@ -278,8 +278,13 @@ def extract_transcript(
     video_url: str,
     output_dir: str | Path = "outputs",
     language: str = "hi-orig,hi,en",
+    location: tuple[str, Path] | None = None,
 ) -> TranscriptResult:
-    """Extract captions from a YouTube URL and write transcript artifacts."""
+    """Extract captions from a YouTube URL and write transcript artifacts.
+
+    `location` overrides the title-derived `(slug, lecture_dir)` for series whose
+    titles don't follow the `Day N | BG X.X` naming.
+    """
 
     output_root = Path(output_dir).expanduser().resolve()
     output_root.mkdir(parents=True, exist_ok=True)
@@ -289,7 +294,7 @@ def extract_transcript(
     title = metadata.get("title")
     duration = metadata.get("duration_string")
 
-    slug, lecture_dir = lecture_location(output_root, title, video_id)
+    slug, lecture_dir = location or lecture_location(output_root, title, video_id)
     work_dir = lecture_dir / "work"
     transcript_dir = lecture_dir / "transcripts"
     work_dir.mkdir(parents=True, exist_ok=True)

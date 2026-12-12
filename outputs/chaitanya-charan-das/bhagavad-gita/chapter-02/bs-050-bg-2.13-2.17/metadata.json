@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-050-bg-2.13-2.17-notes-source.md",
   "notes_path": "notes/bs-050-bg-2.13-2.17-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.13 – 2.17 · What Stays the Same When the Body Changes?",
+  "gist": "The body changes through life and at death while its owner stays the same; tolerance is vigilance that keeps first things first, the world is illusory rather than unreal, and the soul, pervading the body, cannot be destroyed."
 }

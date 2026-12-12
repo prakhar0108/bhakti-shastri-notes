@@ -13,5 +13,9 @@
   "title_hi": "दिन 22 | BG 2.38 - 2.40 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.38 – 2.40 · Why Is No Effort Ever Lost?",
+  "short_title_hi": "BG 2.38 – 2.40 · कोई प्रयास नष्ट क्यों नहीं होता?",
+  "gist": "Equanimous work incurs no sin; the Lord turns from analysis to buddhi-yoga, which Śrīla Prabhupāda reads as devotional service — the one path where no endeavour is lost and no contrary result arises, so nothing spiritual should be compromised.",
+  "gist_hi": "समभाव से किया गया कार्य पाप नहीं लाता; भगवान विश्लेषण से बुद्धि-योग की ओर मुड़ते हैं, जिसे श्रील प्रभुपाद जी भक्ति पढ़ते हैं — वही मार्ग जिसमें कोई प्रयास नष्ट नहीं होता और कोई विपरीत परिणाम नहीं आता, इसलिए आध्यात्मिक चीज़ में कभी समझौता न करें।"
 }

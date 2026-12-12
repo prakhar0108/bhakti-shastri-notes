@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-062-bg-3.14-3.19-notes-source.md",
   "notes_path": "notes/bs-062-bg-3.14-3.19-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 3.14 – 3.19 · Who Stands Behind Nature's Cycle?",
+  "gist": "Behind nature's cycle of food, rain, sacrifice and duty stands the Lord; duty must be vertical as well as horizontal and come from scripture, breaking the cycle means living in vain, and the self-satisfied should still act without attachment."
 }

@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-30-bg-3.5-3.8-notes.hi.md",
   "notes_generator": "gemini-draft-plus-grounding-audit-plus-manual-source-audit",
   "grounding_rule": "Notes are generated only from extracted captions/transcript.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 3.5 – 3.8 · Why Inaction Becomes Hypocrisy",
+  "short_title_hi": "BG 3.5 – 3.8 · निष्क्रियता पाखंड क्यों बन जाती है",
+  "gist": "No one can stay inactive even for a moment; restraining the working senses while the mind dwells on sense objects is hypocrisy (mithyācāra), so controlling the senses with the mind and doing one's prescribed duty without attachment is far superior — for the body, the mind and society.",
+  "gist_hi": "कोई एक क्षण भी निष्क्रिय नहीं रह सकता; कर्मेंद्रियाँ रोककर मन से इंद्रिय-विषयों का चिंतन करना पाखंड (मिथ्याचार) है, इसलिए मन से इंद्रियों को नियंत्रित करके अनासक्त भाव से नियत कर्म करना कहीं श्रेष्ठ है — शरीर, मन और समाज तीनों के लिए।"
 }

@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-030-noi-text-03-part-2-notes-source.md",
   "notes_path": "notes/bs-030-noi-text-03-part-2-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "Nectar of Instruction Text 3 (Part 2) · Why faith and patience?",
+  "gist": "Faith, enthusiasm and patience work together: serving Kṛṣṇa waters the root, bhakti works by disposition not position, patience leaves results to guru and Kṛṣṇa, and the regulative principles are presented appealingly but never diluted."
 }

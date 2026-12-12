@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-076-bg-5.8-5.14-notes-source.md",
   "notes_path": "notes/bs-076-bg-5.8-5.14-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 5.8 – 5.14 · Who Is the Real Doer?",
+  "gist": "The soul initiates while the Supersoul sanctions and nature executes; offered work leaves no stain, even the senses can purify, motivation rather than action binds, and guarding the body's nine gates without identifying with nature brings unshakable peace."
 }

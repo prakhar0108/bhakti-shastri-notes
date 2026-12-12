@@ -13,5 +13,9 @@
   "title_hi": "दिन 24 | BG 2.46 - 2.49 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.46 – 2.49 · The Right to Work, Not to Its Fruit",
+  "short_title_hi": "BG 2.46 – 2.49 · कार्य पर अधिकार, फल पर नहीं",
+  "gist": "One reservoir serves every well; work is your right but the result is not, equanimity is yoga, and those who work for results are misers.",
+  "gist_hi": "एक जलाशय हर कुएँ का काम करता है; कार्य पर तुम्हारा अधिकार है पर फल पर नहीं, समभाव ही योग है, और जो परिणाम के लिए कार्य करते हैं वे कृपण हैं।"
 }

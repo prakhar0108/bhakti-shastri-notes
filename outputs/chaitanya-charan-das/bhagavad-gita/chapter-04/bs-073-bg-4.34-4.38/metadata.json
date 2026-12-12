@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-073-bg-4.34-4.38-notes-source.md",
   "notes_path": "notes/bs-073-bg-4.34-4.38-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 4.34 – 4.38 · Why Approach a Guru?",
+  "gist": "Knowledge is received from a guru through humbleness, inquisitiveness and service; he removes the wall to Kṛṣṇa, and that knowledge shows in seeing all beings as His, carries even the sinful across, burns all karma, and brings inner joy in due course."
 }

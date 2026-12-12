@@ -1,0 +1,22 @@
+{
+  "video_url": "https://www.youtube.com/watch?v=Zhz6eh7pK_U",
+  "video_id": "Zhz6eh7pK_U",
+  "title": "ISO 01 | Śrī Īśopaniṣad Introduction (Part 1) | Bhakti Shastri | HG Radheshyam Das",
+  "unit_label": "Introduction (Part 1)",
+  "short_title": "Introduction (Part 1) · Why We Accept the Vedas As They Are",
+  "gist": "With four defects — mistakes, illusion, cheating and imperfect senses — we cannot create perfect knowledge, so we accept the Vedas, God's own knowledge, as they come through guru-paramparā.",
+  "youtube_title": "SRI ISOPANISAD, Introduction Part 1_Radheshyam Das",
+  "site_title": "ISO, Introduction Part 1",
+  "speaker": "HG Radheshyam Das",
+  "series": "Bhakti Shastri (HG Radheshyam Das)",
+  "sequence": 1,
+  "date": "2020-10-05",
+  "duration": "1:30:30",
+  "caption_language": "iso-01-introduction-part-1.en-orig.vtt",
+  "line_count": 2351,
+  "transcript_path": "transcripts/iso-01-introduction-part-1-clean-transcript.txt",
+  "notes_source_path": "transcripts/iso-01-introduction-part-1-notes-source.md",
+  "notes_path": "notes/iso-01-introduction-part-1-notes.md",
+  "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
+  "grounding_rule": "Commentary written manually from the extracted auto-captions without Gemini; no outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+}

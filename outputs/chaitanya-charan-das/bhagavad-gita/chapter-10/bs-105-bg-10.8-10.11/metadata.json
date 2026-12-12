@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-105-bg-10.8-10.11-notes-source.md",
   "notes_path": "notes/bs-105-bg-10.8-10.11-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 10.8 – 10.11 · Four verses that hold the whole Gītā",
+  "gist": "These four verses compress the whole philosophy: Kṛṣṇa, the proximate source of everything, becomes the devotee's inner home, gives intelligence to those who serve Him with love, and from within lights the lamp that dispels inner darkness."
 }

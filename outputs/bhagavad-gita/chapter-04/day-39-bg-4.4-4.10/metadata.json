@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-39-bg-4.4-4.10-notes.hi.md",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 4.4 – 4.10 · How, When and Why Does the Lord Appear?",
+  "short_title_hi": "BG 4.4 – 4.10 · भगवान कैसे, कब और क्यों प्रकट होते हैं?",
+  "gist": "Krishna remembers every birth while we forget, appears unborn by His own potency whenever dharma declines, and comes in person for His devotees — and whoever knows this in truth surrenders and is not born again.",
+  "gist_hi": "कृष्ण हर जन्म याद रखते हैं जबकि हम भूल जाते हैं; वे अजन्मा होकर अपनी शक्ति से धर्म की ग्लानि होने पर प्रकट होते हैं और भक्तों के लिए स्वयं आते हैं — जो इसे तत्त्व से जानता है, वह शरणागत होकर फिर जन्म नहीं लेता।"
 }

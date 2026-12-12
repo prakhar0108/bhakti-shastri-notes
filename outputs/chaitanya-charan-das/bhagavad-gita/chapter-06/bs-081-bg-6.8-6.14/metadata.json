@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-081-bg-6.8-6.14-notes-source.md",
   "notes_path": "notes/bs-081-bg-6.8-6.14-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 6.8 – 6.14 · How does knowledge reach the heart?",
+  "gist": "Knowledge must move from ears to head to heart past desires and doubts; equal vision embraces all people, yoga supplements but is not essential to bhakti, and every rule of seat, posture and brahmacarya serves fixing the mind on Kṛṣṇa."
 }

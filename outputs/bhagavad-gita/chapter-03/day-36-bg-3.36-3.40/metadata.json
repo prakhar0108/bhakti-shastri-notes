@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-36-bg-3.36-3.40-notes.hi.md",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 3.36 – 3.40 · Why Do We Sin Against Our Will?",
+  "short_title_hi": "BG 3.36 – 3.40 · इच्छा न होते हुए भी पाप क्यों?",
+  "gist": "Arjuna asks what drags a person into sin against his own wish; Kṛṣṇa names lust — born of passion, insatiable, covering knowledge in three degrees — and locates it inside, in the senses, mind and intelligence.",
+  "gist_hi": "अर्जुन पूछते हैं कि व्यक्ति इच्छा न होते हुए भी पाप में क्यों खिंच जाता है; भगवान काम का नाम बताते हैं — रजोगुण से उत्पन्न, अतृप्त, ज्ञान को तीन मात्राओं में ढकने वाला — और उसे भीतर, इंद्रियों, मन और बुद्धि में स्थित बताते हैं।"
 }

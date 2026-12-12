@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-12-bg-2.1-notes.hi.md",
   "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
-  "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged."
+  "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
+  "short_title": "BG 2.1 · Chapter Two Mapped, and Why Arjuna Weeps",
+  "short_title_hi": "BG 2.1 · द्वितीय अध्याय का ढाँचा और अर्जुन के आँसू",
+  "gist": "The G-I-T-A road map of Chapter Two is laid out, and BG 2.1 shows Arjuna's tears as material compassion misapplied, brought before Madhusūdana, the killer of the demon of doubt.",
+  "gist_hi": "द्वितीय अध्याय का G-I-T-A ढाँचा प्रस्तुत होता है, और BG 2.1 अर्जुन के आँसुओं को गलत दिशा में लगी भौतिक करुणा के रूप में दिखाता है, जो संशय रूपी असुर का वध करने वाले मधुसूदन के सामने लाई गई है।"
 }

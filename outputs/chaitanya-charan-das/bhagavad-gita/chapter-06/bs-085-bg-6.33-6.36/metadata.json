@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-085-bg-6.33-6.36-notes-source.md",
   "notes_path": "notes/bs-085-bg-6.33-6.36-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 6.33 – 6.36 · Can the restless mind really be controlled?",
+  "gist": "Arjuna's honest reservation names the mind restless, mad, powerful and obstinate as the wind; Kṛṣṇa empathises and prescribes progressive practice and detachment, encouraging without compromising: with the right process, success is certain."
 }

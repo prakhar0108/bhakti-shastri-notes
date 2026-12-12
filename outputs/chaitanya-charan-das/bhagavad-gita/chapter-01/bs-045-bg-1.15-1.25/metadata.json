@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-045-bg-1.15-1.25-notes-source.md",
   "notes_path": "notes/bs-045-bg-1.15-1.25-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 1.15 – 1.25 · Why Are the Pāṇḍavas Fearless?",
+  "gist": "Kṛṣṇa, the real controller of the senses, stands with the fearless Pāṇḍavas as their conches shatter the Kauravas, then lovingly drives Arjuna's chariot between the armies — where what Arjuna sees is about to confuse him."
 }

@@ -13,5 +13,9 @@
   "notes_path_hi": "notes/day-42-bg-4.25-4.33-notes.hi.md",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 4.25 – 4.33 · What Makes an Act a Sacrifice?",
+  "short_title_hi": "BG 4.25 – 4.33 · कोई कर्म यज्ञ कब बनता है?",
+  "gist": "Krishna lists the many sacrifices people perform — all aim at sense control, one who performs none cannot be happy even here, and every sacrifice culminates in transcendental knowledge.",
+  "gist_hi": "भगवान लोगों द्वारा किए जाने वाले अनेक यज्ञ बताते हैं — सबका लक्ष्य इंद्रिय-संयम है, जो कोई यज्ञ नहीं करता वह यहाँ भी सुखी नहीं हो सकता, और हर यज्ञ की परिणति दिव्य ज्ञान में होती है।"
 }

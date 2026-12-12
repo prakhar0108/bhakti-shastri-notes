@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-083-bg-6.18-6.23-notes-source.md",
   "notes_path": "notes/bs-083-bg-6.18-6.23-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 6.18 – 6.23 · What makes bhakti's samādhi different?",
+  "gist": "Bhakti's samādhi is active participation in Kṛṣṇa's pastimes; being yukta means regulated and connected, sādhana steadies the flickering mind, and love for Kṛṣṇa — the greatest, never-lost gain — frees from misery by spiritual desire."
 }

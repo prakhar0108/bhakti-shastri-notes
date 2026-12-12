@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-088-bg-7.2-7.7-notes-source.md",
   "notes_path": "notes/bs-088-bg-7.2-7.7-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Scripture text is not reproduced: each verse, text or chapter is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 7.2 – 7.7 · How is Kṛṣṇa the source of everything?",
+  "gist": "Kṛṣṇa gives knowledge of Himself in principle, rare and received by revelation: matter is His separated energy, we are His superior energy and not the world's maintainers, everything comes from Him, and nothing is higher."
 }

@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-066-bg-3.37-3.40-notes-source.md",
   "notes_path": "notes/bs-066-bg-3.37-3.40-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 3.37 – 3.40 · Who Is the Enemy Within?",
+  "gist": "Lust is misdirected desire for bliss that respects no boundary; it covers the soul in degrees, burns insatiably as the eternal enemy whose pleasure is the bait, and sits in our own senses, mind and intelligence, so we cannot blame others."
 }

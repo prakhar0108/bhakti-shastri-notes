@@ -13,5 +13,9 @@
   "title_hi": "दिन 18 | BG 2.16 - 2.21 | सांख्य-योग | भक्ति शास्त्र कोर्स",
   "notes_generator": "manual-transcript-grounded-notes-plus-vedabase-verse-verification-no-gemini",
   "grounding_rule": "Commentary is written manually only from the extracted captions/transcript, without Gemini. Main verse reference blocks are separately verified directly against vedabase.io; uncertain captioned recitations remain flagged.",
-  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks."
+  "hindi_notes_rule": "The Hindi note is written from this lecture's own original Hindi captions (the class is delivered in Hindi), not translated from the English note. Its structure, section order and timestamps mirror the English note, and it introduces no claim the English note does not also make. vedabase.io has no Hindi Bhagavad-gita edition, so its verse markers resolve to the same English-verified <Shloka> blocks.",
+  "short_title": "BG 2.16 – 2.21 · Who Kills, and Who Is Killed?",
+  "short_title_hi": "BG 2.16 – 2.21 · कौन मारता है, कौन मरता है?",
+  "gist": "The body cannot be saved and the soul cannot be killed; untouched by the body's six transformations, the soul neither kills nor is killed — so one who truly knows this acts as the Lord's instrument in a war of principle.",
+  "gist_hi": "शरीर बचाया नहीं जा सकता और आत्मा मारी नहीं जा सकती; शरीर के छह परिवर्तनों से अछूती आत्मा न मारती है न मरती है — इसलिए जो यह वास्तव में जानता है वह सिद्धांत के युद्ध में भगवान का निमित्त बनकर कार्य करता है।"
 }

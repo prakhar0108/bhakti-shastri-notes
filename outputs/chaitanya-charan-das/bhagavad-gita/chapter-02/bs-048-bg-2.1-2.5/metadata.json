@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-048-bg-2.1-2.5-notes-source.md",
   "notes_path": "notes/bs-048-bg-2.1-2.5-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 2.1 – 2.5 · Why Does Kṛṣṇa Call Arjuna Unbefitting?",
+  "gist": "Arjuna’s tears reveal ignorance of the real self; Kṛṣṇa rebukes his weakness as unbefitting an ārya — one with spiritual values, not a race — yet Arjuna would rather beg than kill elders who failed Draupadī, though Kṛṣṇa alone protects."
 }

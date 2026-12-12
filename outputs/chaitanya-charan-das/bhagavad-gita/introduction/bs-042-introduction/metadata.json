@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-042-introduction-notes-source.md",
   "notes_path": "notes/bs-042-introduction-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG Introduction · How should we receive the Gītā ‘As It Is’?",
+  "gist": "Prabhupāda presents the Gītā as a prescription to be received in devotion: even one pure devotee is success, the five truths lead to sanātana-dharma, and constant remembrance of Kṛṣṇa is its art, transmitted through the Gauḍīya commentators."
 }

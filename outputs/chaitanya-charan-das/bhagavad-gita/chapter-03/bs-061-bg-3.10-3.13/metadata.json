@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-061-bg-3.10-3.13-notes-source.md",
   "notes_path": "notes/bs-061-bg-3.10-3.13-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 3.10 – 3.13 · Why Offer Before We Enjoy?",
+  "gist": "The Lord created beings with yajña for their care; nature's automatic supply depends on its controllers, taking without offering is theft, and in this age saṅkīrtana and offering food as prasāda free us from reactions."
 }

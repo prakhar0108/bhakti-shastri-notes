@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-047-bg-1.37-1.46-notes-source.md",
   "notes_path": "notes/bs-047-bg-1.37-1.46-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted YouTube auto-captions without Gemini; YouTube tagged this English lecture as Hindi, so the captions render the English speech phonetically in Devanagari. No outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 1.37 – 1.46 · Why Does Arjuna Put Down His Bow?",
+  "gist": "Arjuna’s scripturally informed but still bodily arguments — family dharma, unwanted progeny, fallen ancestors, hell — end with him laying down his bow; the teacher separates principle from context, and shows that belief in a next life is not yet spirituality."
 }

@@ -12,5 +12,7 @@
   "notes_source_path": "transcripts/bs-075-bg-5.1-5.7-notes-source.md",
   "notes_path": "notes/bs-075-bg-5.1-5.7-notes.md",
   "notes_generator": "manual-transcript-grounded-notes-vedabase-embed-only-no-gemini",
-  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page."
+  "grounding_rule": "Commentary written manually from the extracted English auto-captions without Gemini; no outside commentary. Verses are not reproduced: each shloka is shown only as an embedded vedabase.io page.",
+  "short_title": "BG 5.1 – 5.7 · Renounce Action or Act Renounced?",
+  "gist": "Chapter 5 teaches renunciation in action: renounce only the illusion of 'mine', act without hankering or resenting since activity is natural, water the root rather than renounce without yoga, and — like Priyavrata — stay unbound through purity, not the forest."
 }
