@@ -906,6 +906,7 @@ const BG_CHAPTERS_HI = {
   2: "सांख्य-योग",
   3: "कर्म-योग",
   4: "दिव्य ज्ञान",
+  5: "कर्म-योग – कृष्णभावनाभावित कर्म",
 };
 
 /** Build the Hindi navigation tree, listing only the chapters that actually have Hindi notes. */
