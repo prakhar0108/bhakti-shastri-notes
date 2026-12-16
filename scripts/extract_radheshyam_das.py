@@ -7,6 +7,7 @@ afterwards; this script never generates commentary.
 
     uv run python scripts/extract_radheshyam_das.py isopanishad --only 4
     uv run python scripts/extract_radheshyam_das.py isopanishad          # whole book
+    uv run python scripts/extract_radheshyam_das.py discover-yourself
 """
 
 from __future__ import annotations
@@ -22,7 +23,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SECTION_DIR = ROOT / "outputs" / "radheshyam-das"
 CATALOG_PATH = SECTION_DIR / "catalog.json"
 SPEAKER = "HG Radheshyam Das"
-LANGUAGE = "en-orig,hi-orig,en"
+# Īśopaniṣad classes are in English. Discover Yourself is spoken in Hindi.
+BOOK_LANGUAGE = {
+    "isopanishad": "en-orig,hi-orig,en",
+    "discover-yourself": "hi-orig,en-orig,hi",
+}
+BOOK_SERIES = {"discover-yourself": "Discover Yourself"}
 
 
 def isopanishad_unit(site_title: str) -> tuple[str, str]:
@@ -41,14 +47,19 @@ def isopanishad_unit(site_title: str) -> tuple[str, str]:
     return f"introduction{suffix_slug}", f"Śrī Īśopaniṣad Introduction{suffix_title}"
 
 
-def lecture_plan(book: str, sequence: int, lecture: dict) -> tuple[str, str]:
-    """Return the folder slug and display title for one catalog lecture."""
+def lecture_plan(book: str, sequence: int, lecture: dict) -> tuple[str, str, str]:
+    """Return the folder slug, display title and short unit label for one catalog lecture."""
 
     if book == "isopanishad":
         unit_slug, unit_title = isopanishad_unit(lecture["site_title"])
         slug = f"iso-{sequence:02d}-{unit_slug}"
         title = f"ISO {sequence:02d} | {unit_title} | Bhakti Shastri | {SPEAKER}"
-        return slug, title
+        label = unit_title.removeprefix("Śrī Īśopaniṣad ").strip()
+        return slug, title, label
+    if book == "discover-yourself":
+        slug = lecture["slug"]
+        title = f"Discover Yourself · {lecture['unit_title']} | {SPEAKER}"
+        return slug, title, lecture["unit_label"]
     raise SystemExit(f"Folder naming for {book!r} is not defined yet.")
 
 
@@ -69,14 +80,14 @@ def main() -> int:
     for sequence, lecture in enumerate(lectures, start=1):
         if args.only and sequence not in args.only:
             continue
-        slug, title = lecture_plan(args.book, sequence, lecture)
+        slug, title, unit_label = lecture_plan(args.book, sequence, lecture)
         lecture_dir = SECTION_DIR / args.book / slug
         video_url = f"https://www.youtube.com/watch?v={lecture['video_id']}"
         try:
             result = extract_transcript(
                 video_url,
                 output_dir=lecture_dir,
-                language=LANGUAGE,
+                language=BOOK_LANGUAGE.get(args.book, "en-orig,hi-orig,en"),
                 location=(slug, lecture_dir),
             )
         except TranscriptError as exc:
@@ -88,10 +99,11 @@ def main() -> int:
             "video_url": video_url,
             "video_id": lecture["video_id"],
             "title": title,
+            "unit_label": unit_label,
             "youtube_title": result.title,
             "site_title": lecture["site_title"],
             "speaker": SPEAKER,
-            "series": f"Bhakti Shastri ({SPEAKER})",
+            "series": f"{BOOK_SERIES.get(args.book, 'Bhakti Shastri')} ({SPEAKER})",
             "sequence": sequence,
             "date": lecture["date"],
             "duration": result.duration,

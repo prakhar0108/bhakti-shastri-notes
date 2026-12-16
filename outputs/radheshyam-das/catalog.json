@@ -1191,6 +1191,101 @@
           "video_id": "wvqiXwMJeDQ"
         }
       ]
+    },
+    "discover-yourself": {
+      "page": "https://www.youtube.com/playlist?list=PLQV_Ef4ahCVwkGBmEkHW3Z6RlMj7rryEs",
+      "lectures": [
+        {
+          "site_position": 1,
+          "site_title": "Discover the Game of Life",
+          "date": "2021-04-02",
+          "video_id": "aDJ1jTu2dK8",
+          "slug": "dys-00-game-of-life",
+          "unit_title": "Opening Talk · Discover the Game of Life",
+          "unit_label": "Game of Life"
+        },
+        {
+          "site_position": 2,
+          "site_title": "DYS 1 :- Discover Inner Self",
+          "date": "2021-04-03",
+          "video_id": "XAMpa_ze6Ls",
+          "slug": "dys-01-inner-self",
+          "unit_title": "Session 1 · Discover Inner Self",
+          "unit_label": "Inner Self"
+        },
+        {
+          "site_position": 3,
+          "site_title": "DYS 2 :- Discover The Ultimate Genius",
+          "date": "2021-04-05",
+          "video_id": "YCp2KNfY9B0",
+          "slug": "dys-02-ultimate-genius",
+          "unit_title": "Session 2 · Discover the Ultimate Genius",
+          "unit_label": "Ultimate Genius"
+        },
+        {
+          "site_position": 4,
+          "site_title": "DYS 3 :- Discover Manual of Life",
+          "date": "2021-04-09",
+          "video_id": "Vbs3kJqZAm0",
+          "slug": "dys-03-manual-of-life",
+          "unit_title": "Session 3 · Discover the Manual of Life",
+          "unit_label": "Manual of Life"
+        },
+        {
+          "site_position": 5,
+          "site_title": "DYS 4 :- Discover Lasting Solution",
+          "date": "2021-04-10",
+          "video_id": "I0E8A--BEh4",
+          "slug": "dys-04-lasting-solution",
+          "unit_title": "Session 4 · Discover the Lasting Solution",
+          "unit_label": "Lasting Solution"
+        },
+        {
+          "site_position": 6,
+          "site_title": "DYS 5 - Discover Sublime Joy Through Sound",
+          "date": "2021-04-12",
+          "video_id": "27HK0LzeNpY",
+          "slug": "dys-05-sublime-joy-through-sound",
+          "unit_title": "Session 5 · Discover Sublime Joy Through Sound",
+          "unit_label": "Sublime Joy Through Sound"
+        },
+        {
+          "site_position": 7,
+          "site_title": "DYS 6 :- Discover The Real Eternal Love",
+          "date": "2021-04-16",
+          "video_id": "49o8RhqaAGs",
+          "slug": "dys-06-real-eternal-love",
+          "unit_title": "Session 6 · Discover the Real Eternal Love",
+          "unit_label": "Real Eternal Love"
+        },
+        {
+          "site_position": 8,
+          "site_title": "DYS 7 :- Discover The Happy Planet",
+          "date": "2021-04-17",
+          "video_id": "BGwn6tcwL0o",
+          "slug": "dys-07-happy-planet",
+          "unit_title": "Session 7 · Discover the Happy Planet",
+          "unit_label": "Happy Planet"
+        },
+        {
+          "site_position": 9,
+          "site_title": "DYS 8 :- Discover the - True Unity in Diversity",
+          "date": "2021-04-24",
+          "video_id": "fIqTSrJJXbA",
+          "slug": "dys-08-true-unity-in-diversity",
+          "unit_title": "Session 8 · Discover True Unity in Diversity",
+          "unit_label": "True Unity in Diversity"
+        },
+        {
+          "site_position": 10,
+          "site_title": "DYS Q and A Part 1",
+          "date": "2021-05-09",
+          "video_id": "jKIXXnjtTiU",
+          "slug": "dys-09-q-and-a-part-1",
+          "unit_title": "Questions and Answers (Part 1)",
+          "unit_label": "Q&A Part 1"
+        }
+      ]
     }
   }
 }

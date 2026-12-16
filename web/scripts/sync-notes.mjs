@@ -585,6 +585,30 @@ function stripVerificationFlags(body) {
   );
 }
 
+/** YouTube id of a lecture, from `video_id` or the `video_url`. */
+function videoIdOf(metadata) {
+  if (metadata?.video_id) return metadata.video_id;
+  if (!metadata?.video_url) return null;
+  try {
+    const url = new URL(metadata.video_url);
+    return url.hostname === "youtu.be" ? url.pathname.slice(1) : url.searchParams.get("v");
+  } catch {
+    return null;
+  }
+}
+
+/** In-page YouTube player; links to the same video anywhere on the page play in it. */
+function videoPlayer(metadata, lang, { linkedTimestamps = true } = {}) {
+  const videoId = videoIdOf(metadata);
+  if (!videoId) return "";
+  const props = [
+    `videoId="${videoId}"`,
+    lang !== "en" && `lang="${lang}"`,
+    !linkedTimestamps && "linkedTimestamps={false}",
+  ].filter(Boolean);
+  return `<VideoPlayer ${props.join(" ")} />\n\n`;
+}
+
 async function transformBody(rawBody, metadata, strings, counterpartSlug) {
   let body = stripVerificationFlags(stripLeadingHeading(rawBody));
   body = convertAsciiArrowDiagrams(body);
@@ -592,7 +616,9 @@ async function transformBody(rawBody, metadata, strings, counterpartSlug) {
   body = await injectVerses(body);
   body = injectVedabaseEmbeds(body);
   body = commentOutSourceNote(body);
-  return `${lectureMetaLine(metadata, strings, counterpartSlug)}${body.trim()}`;
+  const lang = strings === LANGS.hi ? "hi" : "en";
+  const player = videoPlayer(metadata, lang, { linkedTimestamps: false });
+  return `${lectureMetaLine(metadata, strings, counterpartSlug)}${player}${body.trim()}`;
 }
 
 async function loadMetadata(parentDir) {
@@ -1472,7 +1498,19 @@ async function syncChaitanyaCharanDas(baseDir, urlPrefix) {
 // A note written in the layered template (At a Glance + numbered sections) carries this marker.
 const LAYERED_NOTE = /^<!--\s*lecture-timeline\s*-->$/m;
 
-const RSD_BOOKS = ["isopanishad", "nectar-of-instruction", "bhagavad-gita", "nectar-of-devotion"];
+// Course books, then standalone series taught by the same speaker.
+// Scripture covers come from the main library; Discover Yourself is not one of those four books.
+const RSD_SERIES = [
+  ...["isopanishad", "nectar-of-instruction", "bhagavad-gita", "nectar-of-devotion"].map((slug) =>
+    BOOKS.find((book) => book.slug === slug),
+  ),
+  {
+    slug: "discover-yourself",
+    title: "Discover Yourself",
+    cover: "/covers/discover-yourself.jpg",
+    alt: "Discover Yourself, a course by HG Radheshyam Das",
+  },
+];
 const TIME = String.raw`\d{1,2}:\d{2}(?::\d{2})?`;
 
 function timeToSeconds(time) {
@@ -1659,7 +1697,7 @@ async function transformLayeredLecture(rawBody, metadata, hero, lang = "en") {
     hero.translationHref && `translationHref="${hero.translationHref}"`,
     hero.translationLabel && `translationLabel=${yamlString(hero.translationLabel)}`,
   ].filter(Boolean);
-  return `<LectureHero ${props.join(" ")} />\n\n${body.trim()}`;
+  return `<LectureHero ${props.join(" ")} />\n\n${videoPlayer(metadata, lang)}${body.trim()}`;
 }
 
 // Verse count of each Bhagavad-gītā chapter, for a lecture's "Verses a–b of n" progress.
@@ -1716,7 +1754,7 @@ async function syncRadheshyamDas(baseDir, urlPrefix) {
     const metadata = await loadMetadata(group.parentDir);
     if (!metadata?.video_url) continue;
     const bookSlug = path.relative(RSD_DIR, group.parentDir).split(path.sep)[0];
-    const book = BOOKS.find((b) => b.slug === bookSlug);
+    const book = RSD_SERIES.find((b) => b.slug === bookSlug);
     const total = catalog.books[bookSlug]?.lectures.length ?? metadata.sequence;
     for (const file of group.files.filter((f) => !f.endsWith(".hi.md"))) {
       const rawBody = await readFile(path.join(group.notesDir, file), "utf8");
@@ -1749,17 +1787,15 @@ async function syncRadheshyamDas(baseDir, urlPrefix) {
   if (count === 0) return 0;
 
   const dir = path.join(baseDir, RSD_SLUG);
-  const books = BOOKS.filter((b) => entriesByBook.has(b.slug)).sort(
-    (a, b) => RSD_BOOKS.indexOf(a.slug) - RSD_BOOKS.indexOf(b.slug),
-  );
+  const books = RSD_SERIES.filter((b) => entriesByBook.has(b.slug));
   await writeMdx(
     path.join(dir, "index.mdx"),
     {
       title: RSD_TEACHER,
-      description: `Bhakti Shastri lecture notes by ${RSD_TEACHER}, organized by book.`,
+      description: `Lecture notes by ${RSD_TEACHER}, organized by book and course.`,
     },
     [
-      `Bhakti Shastri lectures by ${RSD_TEACHER}, from [radheshyamdas.com](${catalog.source}).`,
+      `Bhakti Shastri lectures by ${RSD_TEACHER}, from [radheshyamdas.com](${catalog.source}), followed by his other courses.`,
       "",
       "<BookGrid>",
       ...books.map((b) => {

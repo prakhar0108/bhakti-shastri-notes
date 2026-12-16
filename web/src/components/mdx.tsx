@@ -5,6 +5,7 @@ import { Shloka } from "@/components/mdx/shloka";
 import { VedabaseVerse } from "@/components/mdx/vedabase-verse";
 import { BookGrid, BookCard, BookCover } from "@/components/mdx/book-card";
 import { LectureMeta } from "@/components/mdx/lecture-meta";
+import { VideoPlayer } from "@/components/mdx/video-player";
 import {
   ExamQuestions,
   ExamQuestion,
@@ -59,6 +60,7 @@ export function getMDXComponents(components?: MDXComponents) {
     Story,
     Takeaway,
     Ts,
+    VideoPlayer,
     ...components,
   } satisfies MDXComponents;
 }
