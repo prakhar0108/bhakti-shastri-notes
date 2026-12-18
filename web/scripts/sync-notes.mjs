@@ -190,6 +190,38 @@ function vedabasePartLabel(book, part) {
   return `${title} ${part.charAt(0).toUpperCase()}${part.slice(1)}`;
 }
 
+// Bhagavad-gītā verses that vedabase.io publishes only as one joint page (e.g. /bg/5/8-9/);
+// the single-verse URLs for these return 404. Verified against vedabase.io.
+const BG_JOINT_VERSES = [
+  "1.16-18", "1.21-22", "1.32-35", "1.37-38", "2.42-43", "5.8-9", "5.27-28",
+  "6.11-12", "6.13-14", "6.20-23", "10.4-5", "10.12-13", "11.10-11", "11.26-27",
+  "11.41-42", "12.3-4", "12.6-7", "12.13-14", "12.18-19", "13.1-2", "13.6-7",
+  "13.8-12", "14.22-25", "15.3-4", "16.1-3", "16.11-12", "16.13-15", "17.5-6",
+  "17.26-27", "18.51-53",
+].map((range) => {
+  const [chapter, verses] = range.split(".");
+  const [first, last] = verses.split("-").map(Number);
+  return { chapter: Number(chapter), first, last };
+});
+
+/** vedabase.io page and label for a Gītā verse or range, widened to its joint page if needed. */
+function bgVedabaseTarget(chapter, firstVerse, lastVerse = firstVerse) {
+  let first = Number(firstVerse);
+  let last = Number(lastVerse);
+  for (const joint of BG_JOINT_VERSES) {
+    if (joint.chapter === Number(chapter) && joint.first <= last && first <= joint.last) {
+      first = Math.min(first, joint.first);
+      last = Math.max(last, joint.last);
+    }
+  }
+  const range = first === last ? `${first}` : `${first}-${last}`;
+  const label =
+    first === last
+      ? `Bhagavad-gītā ${chapter}.${first}`
+      : `Bhagavad-gītā ${chapter}.${first}–${chapter}.${last}`;
+  return { label, href: `https://vedabase.io/en/library/bg/${chapter}/${range}/` };
+}
+
 /**
  * Replace vedabase markers with an embedded vedabase.io page (no stored verse text):
  * `<!-- vedabase:2.13 -->` for a Gītā verse, `<!-- vedabase:iso/3 -->`, `<!-- vedabase:noi/preface -->`,
@@ -198,10 +230,18 @@ function vedabasePartLabel(book, part) {
 function injectVedabaseEmbeds(body) {
   return body
     .replace(
-      /<!--\s*vedabase:(\d+)\.(\d+)\s*-->/g,
-      (_, chapter, verse) =>
-        `<VedabaseVerse label="Bhagavad-gītā ${chapter}.${verse}" href="https://vedabase.io/en/library/bg/${chapter}/${verse}/" />`,
+      /<!--\s*vedabase:(\d+)\.(\d+)(?:-(?:(\d+)\.)?(\d+))?\s*-->/g,
+      (_, chapter, firstVerse, lastChapter, lastVerse) => {
+        const { label, href } = bgVedabaseTarget(
+          chapter,
+          firstVerse,
+          lastVerse ?? lastChapter ?? firstVerse,
+        );
+        return `<VedabaseVerse label="${label}" href="${href}" />`;
+      },
     )
+    // Adjacent markers for verses of one joint page collapse into a single embed.
+    .replace(/(<VedabaseVerse [^>]*\/>)(?:\s*\1)+/g, "$1")
     .replace(
       /<!--\s*vedabase:(iso|noi|nod)\/([a-z0-9-]+)\s*-->/g,
       (_, book, part) =>
